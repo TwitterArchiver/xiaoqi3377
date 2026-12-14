@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2118327522320593175",
+    "created_at": "2026-11-05T17:32:36.000Z",
+    "display_text_range": [
+      13,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T18:32:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118396075581342190"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2029193542468550657",
+          "start": 0,
+          "username": "zzzzzyy_122"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118396075581342190",
+    "in_reply_to_user_id": "2029193542468550657",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118355874079260933",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zzzzzyy_122 我胸一直疼。但是就是不来 我已疾苦了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2118327522320593175",
+        "created_at": "2026-11-05T17:32:36.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:32:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118396075581342190"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2029193542468550657",
+              "start": 0,
+              "username": "zzzzzyy_122"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118396075581342190",
+        "in_reply_to_user_id": "2029193542468550657",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118355874079260933",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zzzzzyy_122 我胸一直疼。但是就是不来 我已疾苦了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029193542468550657",
+        "conversation_id": "2118327522320593175",
+        "created_at": "2026-11-05T14:52:52.000Z",
+        "display_text_range": [
+          12,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:52:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118355874079260933"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118355874079260933",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118327522320593175",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 我靠我也是…我都肚子隐隐约约疼了好几天了还没来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118396075581342190",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1003,
+          "following_count": 157,
+          "like_count": 789,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1030
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-04T13:54:17.000Z",
+        "description": "只是随便冲浪看黄的号，不约不聊骚\n不要给我发莫名其妙的私信\n女孩们可以和我互fo一起玩吗嘿嘿\nngl: https://t.co/f54UPZI3Xe",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zz1311",
+                "end": 75,
+                "expanded_url": "https://ngl.link/zz1311",
+                "start": 52,
+                "url": "https://t.co/f54UPZI3Xe"
+              }
+            ]
+          }
+        },
+        "id": "2029193542468550657",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118392768087372091",
+        "name": "caTvT",
+        "pinned_tweet_id": "2115468335395791048",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029193542468550657/1781851831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116552375100219392/aLteG9pM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 80,
+          "like_count": 343,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 560
+        },
+        "url": "",
+        "username": "zzzzzyy_122",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

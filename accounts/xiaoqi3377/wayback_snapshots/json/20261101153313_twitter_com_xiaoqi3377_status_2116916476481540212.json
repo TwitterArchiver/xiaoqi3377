@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2116916476481540212",
+    "created_at": "2026-11-01T15:33:13.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:33:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116916476481540212"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2010190899989622786",
+          "start": 3,
+          "username": "dddw520123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116916476481540212",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 38
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116838152124170276",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dddw520123: 焦虑 我他妈忍你很久了 干啥都焦虑 睡觉也焦虑 身材也焦虑 见面也焦虑 被误解也焦虑 人际关系也焦虑 学业也焦虑 工作也焦虑 什么都焦虑 你他妈到底想活出怎样焦虑的人生。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2116916476481540212",
+        "created_at": "2026-11-01T15:33:13.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:33:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116916476481540212"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2010190899989622786",
+              "start": 3,
+              "username": "dddw520123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116916476481540212",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 38
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116838152124170276",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dddw520123: 焦虑 我他妈忍你很久了 干啥都焦虑 睡觉也焦虑 身材也焦虑 见面也焦虑 被误解也焦虑 人际关系也焦虑 学业也焦虑 工作也焦虑 什么都焦虑 你他妈到底想活出怎样焦虑的人生。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2010190899989622786",
+        "conversation_id": "2116838152124170276",
+        "created_at": "2026-11-01T10:21:59.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:21:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116838152124170276"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116838152124170276",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3736,
+          "like_count": 188,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "焦虑 我他妈忍你很久了 干啥都焦虑 睡觉也焦虑 身材也焦虑 见面也焦虑 被误解也焦虑 人际关系也焦虑 学业也焦虑 工作也焦虑 什么都焦虑 你他妈到底想活出怎样焦虑的人生。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116916476481540212",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 984,
+          "following_count": 156,
+          "like_count": 788,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1000
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-11T03:24:04.000Z",
+        "description": "我就是个蛋，别跟蛋计较\n生活号互关＋@kkz0721\n文案可以拿 大部分都是自己找的 谢谢你们的喜欢！\n猎奇提问环节：https://t.co/xVvbNkC7tP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 18,
+                "username": "kkz0721"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/dd46468",
+                "end": 82,
+                "expanded_url": "https://ngl.link/dd46468",
+                "start": 59,
+                "url": "https://t.co/xVvbNkC7tP"
+              }
+            ]
+          }
+        },
+        "id": "2010190899989622786",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116895521273262237",
+        "name": "蛋蛋",
+        "pinned_tweet_id": "2116884772140339508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2010190899989622786/1768103185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110767188298878981/11mjxVQI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 543,
+          "following_count": 27,
+          "like_count": 207,
+          "listed_count": 2,
+          "media_count": 26,
+          "tweet_count": 295
+        },
+        "url": "",
+        "username": "dddw520123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

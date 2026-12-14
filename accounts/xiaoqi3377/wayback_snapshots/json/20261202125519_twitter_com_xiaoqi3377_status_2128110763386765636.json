@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2128110763386765636",
+    "created_at": "2026-12-02T12:55:19.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T13:55:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128110763386765636"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1328263977789509632",
+          "start": 3,
+          "username": "Cylnselika"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128110763386765636",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 829
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127501418726912042",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cylnselika: seni öldürmeyen şeyler hafıza kaybına, panik ataklara, bağırsak sorunlarına, el titremelerine ve kusmaya dönüşüyor"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2128110763386765636",
+        "created_at": "2026-12-02T12:55:19.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:55:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128110763386765636"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1328263977789509632",
+              "start": 3,
+              "username": "Cylnselika"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128110763386765636",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 829
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127501418726912042",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cylnselika: seni öldürmeyen şeyler hafıza kaybına, panik ataklara, bağırsak sorunlarına, el titremelerine ve kusmaya dönüşüyor"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1328263977789509632",
+        "conversation_id": "2127501418726912042",
+        "created_at": "2026-11-30T20:33:59.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T21:33:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127501418726912042"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127501418726912042",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 252,
+          "impression_count": 83815,
+          "like_count": 4893,
+          "quote_count": 49,
+          "reply_count": 20,
+          "retweet_count": 829
+        },
+        "reply_settings": "everyone",
+        "text": "seni öldürmeyen şeyler hafıza kaybına, panik ataklara, bağırsak sorunlarına, el titremelerine ve kusmaya dönüşüyor"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2128110763386765636",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1065,
+          "following_count": 155,
+          "like_count": 830,
+          "listed_count": 1,
+          "media_count": 99,
+          "tweet_count": 1119
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-16T09:10:16.000Z",
+        "description": "",
+        "id": "1328263977789509632",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128107725443748313",
+        "name": "CEYLANN",
+        "pinned_tweet_id": "2117511608419131657",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1328263977789509632/1795760989",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127155369378017280/C_G09ZtH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40011,
+          "following_count": 29571,
+          "like_count": 242534,
+          "listed_count": 6,
+          "media_count": 272,
+          "tweet_count": 33879
+        },
+        "url": "",
+        "username": "Cylnselika",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

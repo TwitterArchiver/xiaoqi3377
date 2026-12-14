@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2128110842415841486",
+    "created_at": "2026-12-02T12:55:37.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T13:55:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128110842415841486"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1518083228136984576",
+          "start": 3,
+          "username": "ArivenDar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128110842415841486",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127571270665642355",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ArivenDar: 我每天"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2128110842415841486",
+        "created_at": "2026-12-02T12:55:37.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:55:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128110842415841486"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1518083228136984576",
+              "start": 3,
+              "username": "ArivenDar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128110842415841486",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127571270665642355",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ArivenDar: 我每天"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1518083228136984576",
+        "conversation_id": "2127571270665642355",
+        "created_at": "2026-12-01T01:11:33.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T02:11:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127571270665642355"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mikasagrada/st…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/mikasagrada/status/2127236176884961768",
+              "start": 4,
+              "url": "https://t.co/8zrTvclpqa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127571270665642355",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 135,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127236176884961768",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我每天 https://t.co/8zrTvclpqa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2128110842415841486",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1065,
+          "following_count": 155,
+          "like_count": 830,
+          "listed_count": 1,
+          "media_count": 99,
+          "tweet_count": 1120
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-24T04:24:13.000Z",
+        "description": "你可以一直陪我玩吗？",
+        "id": "1518083228136984576",
+        "is_identity_verified": false,
+        "location": "好吧",
+        "most_recent_tweet_id": "2127978218670190595",
+        "name": "白烏鴉.",
+        "pinned_tweet_id": "2118616648097599992",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1518083228136984576/1784286261",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117214026761650176/w7VLC_1B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 553,
+          "like_count": 176497,
+          "listed_count": 3,
+          "media_count": 1939,
+          "tweet_count": 15601
+        },
+        "url": "",
+        "username": "ArivenDar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

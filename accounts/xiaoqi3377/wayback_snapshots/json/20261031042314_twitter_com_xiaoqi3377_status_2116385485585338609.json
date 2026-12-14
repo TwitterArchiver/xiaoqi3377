@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2115182638415675393"
+      ],
+      "media_source_tweet_id": [
+        "2115182677879877860"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2116385485585338609",
+    "created_at": "2026-10-31T04:23:14.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T05:23:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116385485585338609"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1974102403965145088",
+          "start": 3,
+          "username": "luci_owo_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UVhLo1xKWh",
+          "end": 38,
+          "expanded_url": "https://x.com/luci_owo_/status/2115182677879877860/video/1",
+          "media_key": "13_2115182638415675393",
+          "start": 15,
+          "url": "https://t.co/UVhLo1xKWh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116385485585338609",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2115182638415675393"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3036
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115182677879877860",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @luci_owo_: https://t.co/UVhLo1xKWh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24404,
+        "height": 720,
+        "media_key": "13_2115182638415675393",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2115182638415675393/img/S_UhX1XUqlIfd7Vy.jpg",
+        "public_metrics": {
+          "view_count": 67219
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115182638415675393/vid/avc1/360x270/who5dlXZnrNyGmmK.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115182638415675393/vid/avc1/480x360/D2JuSOKb0rwqeQ_b.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2115182638415675393/vid/avc1/960x720/tnumtTW5lldijVXO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2115182638415675393/pl/dhnhy-D40G3FJ-57.m3u8?v=cfc"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115182638415675393"
+          ],
+          "media_source_tweet_id": [
+            "2115182677879877860"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2116385485585338609",
+        "created_at": "2026-10-31T04:23:14.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T05:23:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116385485585338609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1974102403965145088",
+              "start": 3,
+              "username": "luci_owo_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UVhLo1xKWh",
+              "end": 38,
+              "expanded_url": "https://x.com/luci_owo_/status/2115182677879877860/video/1",
+              "media_key": "13_2115182638415675393",
+              "start": 15,
+              "url": "https://t.co/UVhLo1xKWh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116385485585338609",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115182638415675393"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3036
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115182677879877860",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @luci_owo_: https://t.co/UVhLo1xKWh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2115182638415675393"
+          ]
+        },
+        "author_id": "1974102403965145088",
+        "conversation_id": "2115182677879877860",
+        "created_at": "2026-10-27T20:43:43.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T21:43:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115182677879877860"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UVhLo1xKWh",
+              "end": 23,
+              "expanded_url": "https://x.com/luci_owo_/status/2115182677879877860/video/1",
+              "media_key": "13_2115182638415675393",
+              "start": 0,
+              "url": "https://t.co/UVhLo1xKWh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115182677879877860",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2115182638415675393"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1080,
+          "impression_count": 112550,
+          "like_count": 9313,
+          "quote_count": 149,
+          "reply_count": 41,
+          "retweet_count": 3036
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/UVhLo1xKWh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116385485585338609",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 701,
+          "following_count": 156,
+          "like_count": 785,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 957
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-03T13:21:18.000Z",
+        "description": "᪺᪺᪺᪺᪺᪺᪺᪺᪺᪺᪺᪺᪺؄",
+        "id": "1974102403965145088",
+        "is_identity_verified": false,
+        "location": "15 yo",
+        "most_recent_tweet_id": "2116366783904969042",
+        "name": "luci",
+        "pinned_tweet_id": "1991442523844407737",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1974102403965145088/1771388090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097312662766157824/Tw4JlKLj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 234,
+          "following_count": 109,
+          "like_count": 27318,
+          "listed_count": 1,
+          "media_count": 336,
+          "tweet_count": 13256
+        },
+        "url": "",
+        "username": "luci_owo_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2129979614017773746",
+    "created_at": "2026-12-07T16:41:27.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T17:41:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129979614017773746"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2129979614017773746",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "冷。冷得要死 很难想象自己在黑龙江的室内会觉得冷。学校供暖太差了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2129979614017773746",
+        "created_at": "2026-12-07T16:41:27.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T17:41:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129979614017773746"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129979614017773746",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "冷。冷得要死 很难想象自己在黑龙江的室内会觉得冷。学校供暖太差了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2129979614017773746",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1082,
+          "following_count": 154,
+          "like_count": 849,
+          "listed_count": 1,
+          "media_count": 117,
+          "tweet_count": 1193
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

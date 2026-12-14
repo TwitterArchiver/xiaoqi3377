@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2124343410136080685",
+    "created_at": "2026-11-22T03:34:10.000Z",
+    "display_text_range": [
+      13,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T04:34:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124345669439901813"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2068186702502580224",
+          "start": 0,
+          "username": "Yangyaneo9a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124345669439901813",
+    "in_reply_to_user_id": "2068186702502580224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124344110563954998",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yangyaneo9a 今天不知道怎么了 我现在没力气吃饭也没力气动。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2124343410136080685",
+        "created_at": "2026-11-22T03:34:10.000Z",
+        "display_text_range": [
+          13,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:34:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124345669439901813"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2068186702502580224",
+              "start": 0,
+              "username": "Yangyaneo9a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124345669439901813",
+        "in_reply_to_user_id": "2068186702502580224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124344110563954998",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yangyaneo9a 今天不知道怎么了 我现在没力气吃饭也没力气动。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068186702502580224",
+        "conversation_id": "2124343410136080685",
+        "created_at": "2026-11-22T03:27:59.000Z",
+        "display_text_range": [
+          12,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:27:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124344110563954998"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124344110563954998",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124343410136080685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 老师 心情值很低的时候就吃吃东西 听听歌 实在不行大睡一觉起来会好一点再开始一天！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124345669439901813",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1072,
+          "following_count": 155,
+          "like_count": 824,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 1083
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T04:20:09.000Z",
+        "description": "順期自然或許也不錯 也會懷念也會哭泣\n喜欢的主播：@iiTvTzcc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 25,
+                "username": "iiTvTzcc"
+              }
+            ]
+          }
+        },
+        "id": "2068186702502580224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124344110563954998",
+        "name": "YY",
+        "pinned_tweet_id": "2120043917903368329",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068186702502580224/1787487676",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123304330786918400/VaMccntD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 87,
+          "like_count": 1680,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 846
+        },
+        "url": "",
+        "username": "Yangyaneo9a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

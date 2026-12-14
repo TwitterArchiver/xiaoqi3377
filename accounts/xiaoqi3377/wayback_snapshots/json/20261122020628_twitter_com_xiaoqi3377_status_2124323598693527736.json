@@ -1,0 +1,109 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2124323598693527736",
+    "created_at": "2026-11-22T02:06:28.000Z",
+    "display_text_range": [
+      0,
+      133
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T03:06:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124323598693527736"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2124323598693527736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "突然想起了很多以前的事情 自卑好像贯彻了一辈子 初中时候因为一句你笑起来很猥琐 我初中两年都没有摘下口罩的勇气 就连吃饭喝水都不摘下来 现在 我学会了化妆打扮 但是和你对视的时候 我为什么还是很窘迫的移开目光呢 为什么还会下意识的低头挡住脸呢。明明我知道自己很可爱的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2124323598693527736",
+        "created_at": "2026-11-22T02:06:28.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:06:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124323598693527736"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124323598693527736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "突然想起了很多以前的事情 自卑好像贯彻了一辈子 初中时候因为一句你笑起来很猥琐 我初中两年都没有摘下口罩的勇气 就连吃饭喝水都不摘下来 现在 我学会了化妆打扮 但是和你对视的时候 我为什么还是很窘迫的移开目光呢 为什么还会下意识的低头挡住脸呢。明明我知道自己很可爱的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124323598693527736",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1073,
+          "following_count": 155,
+          "like_count": 821,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 1087
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

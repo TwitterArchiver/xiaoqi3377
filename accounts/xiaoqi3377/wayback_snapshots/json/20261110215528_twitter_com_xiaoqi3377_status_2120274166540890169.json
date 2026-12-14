@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2120274166540890169",
+    "created_at": "2026-11-10T21:55:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T22:55:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120274166540890169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1516302297835642881",
+          "start": 3,
+          "username": "skip_and_loafer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120274166540890169",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21521
+    },
+    "referenced_tweets": [
+      {
+        "id": "2088868356711649775",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @skip_and_loafer: 🍂━━━━━━━━\n\nスキップとローファー\n　　2nd season\n　ティザーPV公開\n\n━━━━━━━━━🐼\n\n「スキップとローファー 2nd season」\n2027年4月から放送決定🎉\nティザーPVを公開👞\n\nいつのまにかハッピ…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 57098,
+        "height": 1080,
+        "media_key": "13_2087867743819431936",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2087867743819431936/img/-ryN_KKHBKwV6Z_j.jpg",
+        "public_metrics": {
+          "view_count": 921660
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087867743819431936/vid/avc1/480x270/bpdpwRD-ubfvuyxI.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087867743819431936/vid/avc1/1920x1080/7sBU6JQ0cj5o7xBp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087867743819431936/vid/avc1/1280x720/9gWzyxRt5AhQlAov.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2087867743819431936/pl/Gnzv6dSDjopp6sTl.m3u8?v=d3b"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2087867743819431936/vid/avc1/640x360/tgGmdd_ObI3sy60S.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2120274166540890169",
+        "created_at": "2026-11-10T21:55:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T22:55:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120274166540890169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1516302297835642881",
+              "start": 3,
+              "username": "skip_and_loafer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120274166540890169",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21521
+        },
+        "referenced_tweets": [
+          {
+            "id": "2088868356711649775",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @skip_and_loafer: 🍂━━━━━━━━\n\nスキップとローファー\n　　2nd season\n　ティザーPV公開\n\n━━━━━━━━━🐼\n\n「スキップとローファー 2nd season」\n2027年4月から放送決定🎉\nティザーPVを公開👞\n\nいつのまにかハッピ…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2087867743819431936"
+          ]
+        },
+        "author_id": "1516302297835642881",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2088868356711649775",
+        "created_at": "2026-08-16T06:00:00.000Z",
+        "display_text_range": [
+          0,
+          175
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-16T07:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2088868356711649775"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 175,
+              "start": 170,
+              "tag": "スキロー"
+            }
+          ],
+          "urls": [
+            {
+              "description": "TVアニメ「スキップとローファー 2nd season」2027年4月から放送開始！https://skip-and-loafer....",
+              "display_url": "youtu.be/SizD56s6guU",
+              "end": 168,
+              "expanded_url": "https://youtu.be/SizD56s6guU",
+              "images": [
+                {
+                  "height": 720,
+                  "url": "https://pbs.twimg.com/news_img/2120100978418475008/q-fDNeQZ?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2120100978418475008/q-fDNeQZ?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 145,
+              "status": 200,
+              "title": "TVアニメ「スキップとローファー 2nd season」ティザーPV | 2027年4月放送開始！",
+              "unwound_url": "https://www.youtube.com/watch?v=SizD56s6guU&feature=youtu.be",
+              "url": "https://t.co/yjl6YdhV7F"
+            },
+            {
+              "display_url": "pic.x.com/Wh1YjpV1D4",
+              "end": 199,
+              "expanded_url": "https://x.com/skip_and_loafer/status/2088868356711649775/video/1",
+              "media_key": "13_2087867743819431936",
+              "start": 176,
+              "url": "https://t.co/Wh1YjpV1D4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2088868356711649775",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2087867743819431936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4647,
+          "impression_count": 4747760,
+          "like_count": 62179,
+          "quote_count": 5700,
+          "reply_count": 173,
+          "retweet_count": 21521
+        },
+        "reply_settings": "everyone",
+        "text": "🍂━━━━━━━━\n\nスキップとローファー\n　　2nd season\n　ティザーPV公開\n\n━━━━━━━━━🐼\n\n「スキップとローファー 2nd season」\n2027年4月から放送決定🎉\nティザーPVを公開👞\n\nいつのまにかハッピーな\nスクールライフ・コメディ\n新たなステップへ！\n\nhttps://t.co/yjl6YdhV7F\n\n#スキロー https://t.co/Wh1YjpV1D4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120274166540890169",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 994,
+          "following_count": 157,
+          "like_count": 796,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1069
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-19T06:27:34.000Z",
+        "description": "TVアニメ2027年4月放送🌸「月刊アフタヌーン」(講談社刊)で好評連載中の『スキップとローファー』TVアニメ公式アカウント👞  いつのまにかハッピーなスクールライフ・コメディ🍀 原作コミックス1～13巻発売中！ 推奨ハッシュタグ：#スキップとローファー #スキロー",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 127,
+                "start": 116,
+                "tag": "スキップとローファー"
+              },
+              {
+                "end": 133,
+                "start": 128,
+                "tag": "スキロー"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "skip-and-loafer.com",
+                "end": 23,
+                "expanded_url": "https://skip-and-loafer.com/",
+                "start": 0,
+                "url": "https://t.co/FNFM2rYHta"
+              }
+            ]
+          }
+        },
+        "id": "1516302297835642881",
+        "is_identity_verified": false,
+        "location": "つばめ西高校",
+        "most_recent_tweet_id": "2120101265544020273",
+        "name": "TVアニメ『スキップとローファー 2nd season』公式＠2027年4月放送開始🌸",
+        "pinned_tweet_id": "2088868356711649775",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1516302297835642881/1786860801",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088871669825986561/z7DAnrIL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124806,
+          "following_count": 37,
+          "like_count": 19,
+          "listed_count": 542,
+          "media_count": 605,
+          "tweet_count": 2567
+        },
+        "url": "https://t.co/FNFM2rYHta",
+        "username": "skip_and_loafer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

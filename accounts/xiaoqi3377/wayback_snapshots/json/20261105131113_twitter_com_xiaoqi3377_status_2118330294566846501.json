@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2117971938710847557",
+    "created_at": "2026-11-05T13:11:13.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:11:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118330294566846501"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2099132606092820480",
+          "start": 0,
+          "username": "Erjiu09"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118330294566846501",
+    "in_reply_to_user_id": "2099132606092820480",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118001815610331480",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Erjiu09 想得美"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2117971938710847557",
+        "created_at": "2026-11-05T13:11:13.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:11:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118330294566846501"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2099132606092820480",
+              "start": 0,
+              "username": "Erjiu09"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118330294566846501",
+        "in_reply_to_user_id": "2099132606092820480",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118001815610331480",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Erjiu09 想得美"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099132606092820480",
+        "conversation_id": "2117971938710847557",
+        "created_at": "2026-11-04T15:25:58.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T16:25:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118001815610331480"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118001815610331480",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117971938710847557",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 完全是可以成为我妈妈的女性啊😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118330294566846501",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 157,
+          "like_count": 788,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1026
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-13T13:56:24.000Z",
+        "description": "",
+        "id": "2099132606092820480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118001815610331480",
+        "name": "John",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099132606092820480/1791970340",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099135407955030017/EYjvdSaL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 58,
+          "like_count": 236,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 82
+        },
+        "url": "",
+        "username": "Erjiu09",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

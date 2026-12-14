@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2113590031302762758",
+    "created_at": "2026-10-23T11:15:06.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T12:15:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113590031302762758"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2088725318026817536",
+          "start": 3,
+          "username": "Pizaaaalb5c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113590031302762758",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 327
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112967862453449040",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Pizaaaalb5c: 此生最大的性幻想就是对方做到一半突然呆愣着看向我大汗淋漓、没有任何表情管理的素颜，然后紧紧抱住我，忍不住呢喃“好爱你啊…要一辈子都这样在一起啊……”"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2113590031302762758",
+        "created_at": "2026-10-23T11:15:06.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:15:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113590031302762758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2088725318026817536",
+              "start": 3,
+              "username": "Pizaaaalb5c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113590031302762758",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 327
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112967862453449040",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Pizaaaalb5c: 此生最大的性幻想就是对方做到一半突然呆愣着看向我大汗淋漓、没有任何表情管理的素颜，然后紧紧抱住我，忍不住呢喃“好爱你啊…要一辈子都这样在一起啊……”"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2088725318026817536",
+        "conversation_id": "2112967862453449040",
+        "created_at": "2026-10-21T18:02:50.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T19:02:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112967862453449040"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112967862453449040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 331,
+          "impression_count": 85988,
+          "like_count": 3695,
+          "quote_count": 59,
+          "reply_count": 169,
+          "retweet_count": 327
+        },
+        "reply_settings": "everyone",
+        "text": "此生最大的性幻想就是对方做到一半突然呆愣着看向我大汗淋漓、没有任何表情管理的素颜，然后紧紧抱住我，忍不住呢喃“好爱你啊…要一辈子都这样在一起啊……”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113590031302762758",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 395,
+          "following_count": 161,
+          "like_count": 812,
+          "listed_count": 0,
+          "media_count": 160,
+          "tweet_count": 1000
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T20:32:26.000Z",
+        "description": "INFP ♍️ 06\n焦虑型依恋 sub\n我是很滥情的人，谁陪着我我就喜欢谁，我是缺爱逼 必须有人来当我的精神支柱",
+        "id": "2088725318026817536",
+        "is_identity_verified": false,
+        "location": "纯绿🚪52",
+        "most_recent_tweet_id": "2113580214529995230",
+        "name": "君隐玉",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088725318026817536/1792696072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110211503039397888/5O3je6IR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1090,
+          "following_count": 29,
+          "like_count": 6812,
+          "listed_count": 1,
+          "media_count": 70,
+          "tweet_count": 777
+        },
+        "url": "",
+        "username": "Pizaaaalb5c",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

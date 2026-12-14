@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120199117267681280"
+      ],
+      "media_source_tweet_id": [
+        "2120199166030688542"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2120736016466411743",
+    "created_at": "2026-11-12T04:30:42.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T05:30:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120736016466411743"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "824182747593867265",
+          "start": 3,
+          "username": "soylerezan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PhsCUct39p",
+          "end": 93,
+          "expanded_url": "https://x.com/soylerezan/status/2120199166030688542/video/1",
+          "media_key": "13_2120199117267681280",
+          "start": 70,
+          "url": "https://t.co/PhsCUct39p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120736016466411743",
+    "lang": "tr",
+    "media_metadata": [
+      {
+        "media_key": "13_2120199117267681280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13223
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120199166030688542",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @soylerezan: Cinsel olmayan samimiyet o kadar kaybolmuş bir sanat. https://t.co/PhsCUct39p"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21269,
+        "height": 640,
+        "media_key": "13_2120199117267681280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120199117267681280/img/ijxUqTq5hcmZlrLL.jpg",
+        "public_metrics": {
+          "view_count": 531658
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120199117267681280/vid/avc1/454x270/4dbBZpZ9g_zMgnGE.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120199117267681280/vid/avc1/606x360/nenHKLjSZ922BJ0y.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120199117267681280/vid/avc1/1080x640/1mQEi8hNXQR5DmNt.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120199117267681280/pl/Y2outrXMYeWxvB-n.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120199117267681280"
+          ],
+          "media_source_tweet_id": [
+            "2120199166030688542"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2120736016466411743",
+        "created_at": "2026-11-12T04:30:42.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T05:30:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120736016466411743"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "824182747593867265",
+              "start": 3,
+              "username": "soylerezan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PhsCUct39p",
+              "end": 93,
+              "expanded_url": "https://x.com/soylerezan/status/2120199166030688542/video/1",
+              "media_key": "13_2120199117267681280",
+              "start": 70,
+              "url": "https://t.co/PhsCUct39p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120736016466411743",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2120199117267681280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13223
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120199166030688542",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @soylerezan: Cinsel olmayan samimiyet o kadar kaybolmuş bir sanat. https://t.co/PhsCUct39p"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120199117267681280"
+          ]
+        },
+        "author_id": "824182747593867265",
+        "conversation_id": "2120199166030688542",
+        "created_at": "2026-11-10T16:57:27.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T17:57:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120199166030688542"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PhsCUct39p",
+              "end": 77,
+              "expanded_url": "https://x.com/soylerezan/status/2120199166030688542/video/1",
+              "media_key": "13_2120199117267681280",
+              "start": 54,
+              "url": "https://t.co/PhsCUct39p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120199166030688542",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2120199117267681280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6717,
+          "impression_count": 1200441,
+          "like_count": 70270,
+          "quote_count": 608,
+          "reply_count": 101,
+          "retweet_count": 13223
+        },
+        "reply_settings": "everyone",
+        "text": "Cinsel olmayan samimiyet o kadar kaybolmuş bir sanat. https://t.co/PhsCUct39p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120736016466411743",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 997,
+          "following_count": 158,
+          "like_count": 796,
+          "listed_count": 0,
+          "media_count": 109,
+          "tweet_count": 1078
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-01-25T09:10:54.000Z",
+        "description": "Hayvanları ve bitkileri seven bir ziraat yüksek mühendis",
+        "id": "824182747593867265",
+        "is_identity_verified": false,
+        "location": "İstanbul, Türkiye",
+        "most_recent_tweet_id": "2120602490194526497",
+        "name": "R",
+        "pinned_tweet_id": "1860411121129107927",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/824182747593867265/1755960019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116861866081234944/iOcilQQY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11739,
+          "following_count": 2190,
+          "like_count": 105624,
+          "listed_count": 2,
+          "media_count": 477,
+          "tweet_count": 20237
+        },
+        "url": "",
+        "username": "soylerezan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2118550585746309407",
+    "created_at": "2026-11-06T03:46:35.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T04:46:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118550585746309407"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2081472398390353920",
+          "start": 3,
+          "username": "myz_cn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118550585746309407",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118199564494930363",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @myz_cn: 好想哭 想被照顾 想被宠爱 想趴在一个人的身上被摸头 想把心脏挖出来 想把我的情感聚集起来然后吐一地 想一个人跑到角落里哭 然后用头锤墙 永远待在角落里"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2118550585746309407",
+        "created_at": "2026-11-06T03:46:35.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T04:46:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118550585746309407"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2081472398390353920",
+              "start": 3,
+              "username": "myz_cn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118550585746309407",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118199564494930363",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @myz_cn: 好想哭 想被照顾 想被宠爱 想趴在一个人的身上被摸头 想把心脏挖出来 想把我的情感聚集起来然后吐一地 想一个人跑到角落里哭 然后用头锤墙 永远待在角落里"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081472398390353920",
+        "conversation_id": "2118199564494930363",
+        "created_at": "2026-11-05T04:31:45.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T05:31:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118199564494930363"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118199564494930363",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 3942,
+          "like_count": 212,
+          "quote_count": 1,
+          "reply_count": 17,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "好想哭 想被照顾 想被宠爱 想趴在一个人的身上被摸头 想把心脏挖出来 想把我的情感聚集起来然后吐一地 想一个人跑到角落里哭 然后用头锤墙 永远待在角落里"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118550585746309407",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1004,
+          "following_count": 157,
+          "like_count": 791,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 1035
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T20:11:54.000Z",
+        "description": "祝你幸福，陌生人。",
+        "id": "2081472398390353920",
+        "is_identity_verified": false,
+        "location": "你家地下室",
+        "most_recent_tweet_id": "2118541564393734350",
+        "name": "myz.",
+        "pinned_tweet_id": "2111976124649796000",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081472398390353920/1789280669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107285386292543488/OyWxemyY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 282,
+          "following_count": 19,
+          "like_count": 11157,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 337
+        },
+        "url": "",
+        "username": "myz_cn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

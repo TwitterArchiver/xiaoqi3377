@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2110754131845812692",
+    "created_at": "2026-10-15T15:26:15.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T16:26:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110754131845812692"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1670322365912461313",
+          "start": 3,
+          "username": "Seraphinexe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110754131845812692",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 357
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110423537794400341",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Seraphinexe: 我们不会再彻夜畅聊了对吗。\n你不会再夸我可爱了对吗。\n你不会再说想我了对吗。\n你不再需要我了\n对。吗。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2110754131845812692",
+        "created_at": "2026-10-15T15:26:15.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:26:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110754131845812692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1670322365912461313",
+              "start": 3,
+              "username": "Seraphinexe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110754131845812692",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 357
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110423537794400341",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Seraphinexe: 我们不会再彻夜畅聊了对吗。\n你不会再夸我可爱了对吗。\n你不会再说想我了对吗。\n你不再需要我了\n对。吗。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1670322365912461313",
+        "conversation_id": "2110423537794400341",
+        "created_at": "2026-10-14T17:32:35.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T18:32:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110423537794400341"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110423537794400341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 92,
+          "impression_count": 45996,
+          "like_count": 1929,
+          "quote_count": 26,
+          "reply_count": 128,
+          "retweet_count": 357
+        },
+        "reply_settings": "everyone",
+        "text": "我们不会再彻夜畅聊了对吗。\n你不会再夸我可爱了对吗。\n你不会再说想我了对吗。\n你不再需要我了\n对。吗。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110754131845812692",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 393,
+          "following_count": 160,
+          "like_count": 806,
+          "listed_count": 0,
+          "media_count": 152,
+          "tweet_count": 982
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-18T06:47:55.000Z",
+        "description": "有些昨天是今天渴望的明天",
+        "id": "1670322365912461313",
+        "is_identity_verified": false,
+        "location": "柏林",
+        "most_recent_tweet_id": "2110740384846659641",
+        "name": "郁闷的土豆",
+        "pinned_tweet_id": "2070016020941811851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1670322365912461313/1791308371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107527583835553792/6xGlo-1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1305,
+          "following_count": 119,
+          "like_count": 7604,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 785
+        },
+        "url": "",
+        "username": "Seraphinexe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2118311945300554216",
+    "created_at": "2026-11-05T11:58:18.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T12:58:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118311945300554216"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1829588595315003392",
+          "start": 3,
+          "username": "yi4eert"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118311945300554216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 221
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117670941903761429",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yi4eert: 你再牛逼碰到软软萌萌的小狗喝醉酒红着脸赖在怀里说爱你你也没招了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2118311945300554216",
+        "created_at": "2026-11-05T11:58:18.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:58:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118311945300554216"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1829588595315003392",
+              "start": 3,
+              "username": "yi4eert"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118311945300554216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 221
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117670941903761429",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yi4eert: 你再牛逼碰到软软萌萌的小狗喝醉酒红着脸赖在怀里说爱你你也没招了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1829588595315003392",
+        "conversation_id": "2117670941903761429",
+        "created_at": "2026-11-03T17:31:11.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T18:31:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117670941903761429"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117670941903761429",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 129,
+          "impression_count": 50920,
+          "like_count": 2511,
+          "quote_count": 59,
+          "reply_count": 127,
+          "retweet_count": 221
+        },
+        "reply_settings": "everyone",
+        "text": "你再牛逼碰到软软萌萌的小狗喝醉酒红着脸赖在怀里说爱你你也没招了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118311945300554216",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 157,
+          "like_count": 788,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 1018
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-30T18:35:06.000Z",
+        "description": "infp /成分复杂/想发什么发什么/不被定义看感觉/存在即合理 内容🈲二改 谢谢每一个你的喜欢",
+        "id": "1829588595315003392",
+        "is_identity_verified": false,
+        "location": "好好生活 睡个好觉",
+        "most_recent_tweet_id": "2118082168870121837",
+        "name": "nrel",
+        "pinned_tweet_id": "1868830180405657611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1829588595315003392/1729750098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1829588858989625374/-UECBccc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11067,
+          "following_count": 7,
+          "like_count": 1803,
+          "listed_count": 11,
+          "media_count": 434,
+          "tweet_count": 2442
+        },
+        "url": "",
+        "username": "yi4eert",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

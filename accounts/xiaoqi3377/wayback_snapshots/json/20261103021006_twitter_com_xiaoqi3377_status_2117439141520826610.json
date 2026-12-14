@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2117439141520826610",
+    "created_at": "2026-11-03T02:10:06.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T03:10:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117439141520826610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1518083228136984576",
+          "start": 3,
+          "username": "ArivenDar"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117439141520826610",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117438094828016100",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ArivenDar: 我每天在家里都会有，常常觉得现在的地方不属于我"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2117439141520826610",
+        "created_at": "2026-11-03T02:10:06.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T03:10:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117439141520826610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1518083228136984576",
+              "start": 3,
+              "username": "ArivenDar"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117439141520826610",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117438094828016100",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ArivenDar: 我每天在家里都会有，常常觉得现在的地方不属于我"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1518083228136984576",
+        "conversation_id": "2117438094828016100",
+        "created_at": "2026-11-03T02:05:56.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T03:05:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117438094828016100"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/thinkerbel1l/s…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/thinkerbel1l/status/2116939356049211738",
+              "start": 24,
+              "url": "https://t.co/sDqkVBdu5u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117438094828016100",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116939356049211738",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我每天在家里都会有，常常觉得现在的地方不属于我 https://t.co/sDqkVBdu5u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117439141520826610",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 989,
+          "following_count": 156,
+          "like_count": 781,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 1000
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-24T04:24:13.000Z",
+        "description": "你可以一直陪我玩吗？",
+        "id": "1518083228136984576",
+        "is_identity_verified": false,
+        "location": "好吧",
+        "most_recent_tweet_id": "2117438094828016100",
+        "name": "白烏鴉.",
+        "pinned_tweet_id": "2064551618436313236",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1518083228136984576/1784286261",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117214026761650176/w7VLC_1B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 874,
+          "following_count": 2341,
+          "like_count": 165754,
+          "listed_count": 3,
+          "media_count": 1856,
+          "tweet_count": 15175
+        },
+        "url": "",
+        "username": "ArivenDar",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

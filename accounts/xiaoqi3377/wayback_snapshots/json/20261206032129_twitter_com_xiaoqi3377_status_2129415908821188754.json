@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2129253550245199895",
+    "created_at": "2026-12-06T03:21:29.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T04:21:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129415908821188754"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2029552862637002752",
+          "start": 0,
+          "username": "HPnqm14412"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129415908821188754",
+    "in_reply_to_user_id": "2029552862637002752",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129392295946649696",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HPnqm14412 错误的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2129253550245199895",
+        "created_at": "2026-12-06T03:21:29.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:21:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129415908821188754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2029552862637002752",
+              "start": 0,
+              "username": "HPnqm14412"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129415908821188754",
+        "in_reply_to_user_id": "2029552862637002752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129392295946649696",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HPnqm14412 错误的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2029552862637002752",
+        "conversation_id": "2129253550245199895",
+        "created_at": "2026-12-06T01:47:40.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T02:47:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129392295946649696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129392295946649696",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129373652332495061",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 感觉越长大朋友越少是对的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2129415908821188754",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1081,
+          "following_count": 155,
+          "like_count": 841,
+          "listed_count": 1,
+          "media_count": 110,
+          "tweet_count": 1169
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-05T13:41:37.000Z",
+        "description": "野狗一样的人生",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hpnqm14412",
+                "end": 23,
+                "expanded_url": "https://ngl.link/hpnqm14412",
+                "start": 0,
+                "url": "https://t.co/tXWhX5sBKd"
+              }
+            ]
+          }
+        },
+        "id": "2029552862637002752",
+        "is_identity_verified": false,
+        "location": "机厅",
+        "most_recent_tweet_id": "2129402932017975532",
+        "name": "KAKBQ",
+        "pinned_tweet_id": "2127763651692282352",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029552862637002752/1772736367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041106418296823808/byR9otbE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72,
+          "following_count": 76,
+          "like_count": 1014,
+          "listed_count": 0,
+          "media_count": 665,
+          "tweet_count": 4368
+        },
+        "url": "https://t.co/tXWhX5sBKd",
+        "username": "HPnqm14412",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

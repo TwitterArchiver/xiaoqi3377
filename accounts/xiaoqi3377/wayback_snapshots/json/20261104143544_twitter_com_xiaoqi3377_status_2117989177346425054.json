@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2117971938710847557",
+    "created_at": "2026-11-04T14:35:44.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T15:35:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117989177346425054"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1028492591916965888",
+          "start": 0,
+          "username": "boboka47931478"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117989177346425054",
+    "in_reply_to_user_id": "1028492591916965888",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117981907766198712",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@boboka47931478 笑死我了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 754,
+        "media_key": "3_2117981896324100096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSVUCsbMAAqT8k.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2117971938710847557",
+        "created_at": "2026-11-04T14:35:44.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:35:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117989177346425054"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1028492591916965888",
+              "start": 0,
+              "username": "boboka47931478"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117989177346425054",
+        "in_reply_to_user_id": "1028492591916965888",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117981907766198712",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@boboka47931478 笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117981896324100096"
+          ]
+        },
+        "author_id": "1028492591916965888",
+        "conversation_id": "2117971938710847557",
+        "created_at": "2026-11-04T14:06:51.000Z",
+        "display_text_range": [
+          11,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:06:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117981907766198712"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fPYoUcQHag",
+              "end": 35,
+              "expanded_url": "https://x.com/boboka47931478/status/2117981907766198712/photo/1",
+              "media_key": "3_2117981896324100096",
+              "start": 12,
+              "url": "https://t.co/fPYoUcQHag"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117981907766198712",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2117981896324100096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117971938710847557",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 https://t.co/fPYoUcQHag"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117989177346425054",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 989,
+          "following_count": 156,
+          "like_count": 784,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 1004
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-08-12T04:05:17.000Z",
+        "description": "i lost",
+        "id": "1028492591916965888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117981907766198712",
+        "name": "bobika",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1028492591916965888/1605290088",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1327308943316578310/0TG761kL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 33,
+          "like_count": 55,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 340
+        },
+        "url": "",
+        "username": "boboka47931478",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

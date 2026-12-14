@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2124343410136080685",
+    "created_at": "2026-11-22T04:09:47.000Z",
+    "display_text_range": [
+      14,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T05:09:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124354633883910286"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1981751511584768000",
+          "start": 0,
+          "username": "bluesoul9173"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124354633883910286",
+    "in_reply_to_user_id": "1981751511584768000",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124353579951837508",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bluesoul9173 😿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2124343410136080685",
+        "created_at": "2026-11-22T04:09:47.000Z",
+        "display_text_range": [
+          14,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:09:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124354633883910286"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1981751511584768000",
+              "start": 0,
+              "username": "bluesoul9173"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124354633883910286",
+        "in_reply_to_user_id": "1981751511584768000",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124353579951837508",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bluesoul9173 😿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1981751511584768000",
+        "conversation_id": "2124343410136080685",
+        "created_at": "2026-11-22T04:05:36.000Z",
+        "display_text_range": [
+          12,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:05:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124353579951837508"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124353579951837508",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124343410136080685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 🫂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124354633883910286",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1072,
+          "following_count": 155,
+          "like_count": 825,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 1085
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-24T15:56:45.000Z",
+        "description": "Hihi 我是蓝魂 来自马来西亚🇲🇾 是新人vtuber 请多多支持 V-Nexus審核中",
+        "id": "1981751511584768000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124353852564717785",
+        "name": "蓝魂Bluesoul｜🇲🇾Vtuber",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1981751511584768000/1761322024",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981754118344515584/_R4pJkd2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 475,
+          "like_count": 10330,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 855
+        },
+        "url": "",
+        "username": "bluesoul9173",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

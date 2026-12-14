@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117770055752597505"
+      ],
+      "media_source_tweet_id": [
+        "2117770076157825132"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2118312427133771992",
+    "created_at": "2026-11-05T12:00:13.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:00:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118312427133771992"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1854476320203218944",
+          "start": 3,
+          "username": "ismearlhear"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NA2XVpBe3S",
+          "end": 73,
+          "expanded_url": "https://x.com/kynnthed/status/2117770076157825132/video/1?s=46",
+          "media_key": "13_2117770055752597505",
+          "start": 50,
+          "url": "https://t.co/NA2XVpBe3S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118312427133771992",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2117770055752597505"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 315
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118112507009130967",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ismearlhear: MDS O MELHOR PORNO DO MUNDO VSF\n\nhttps://t.co/NA2XVpBe3S"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10880,
+        "height": 320,
+        "media_key": "13_2117770055752597505",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117770055752597505/img/lKp2gHfzWliRtB5M.jpg",
+        "public_metrics": {
+          "view_count": 577789
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117770055752597505/vid/avc1/320x320/zl12-Tna3a-TRcoG.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117770055752597505/pl/DLjsGFU92vvW5mjs.m3u8?tag=14"
+          }
+        ],
+        "width": 320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117770055752597505"
+          ],
+          "media_source_tweet_id": [
+            "2117770076157825132"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2118312427133771992",
+        "created_at": "2026-11-05T12:00:13.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:00:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118312427133771992"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1854476320203218944",
+              "start": 3,
+              "username": "ismearlhear"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NA2XVpBe3S",
+              "end": 73,
+              "expanded_url": "https://x.com/kynnthed/status/2117770076157825132/video/1?s=46",
+              "media_key": "13_2117770055752597505",
+              "start": 50,
+              "url": "https://t.co/NA2XVpBe3S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118312427133771992",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2117770055752597505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 315
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118112507009130967",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ismearlhear: MDS O MELHOR PORNO DO MUNDO VSF\n\nhttps://t.co/NA2XVpBe3S"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117770055752597505"
+          ],
+          "media_source_tweet_id": [
+            "2117770076157825132"
+          ]
+        },
+        "author_id": "1854476320203218944",
+        "conversation_id": "2118112507009130967",
+        "created_at": "2026-11-04T22:45:48.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T23:45:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118112507009130967"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NA2XVpBe3S",
+              "end": 56,
+              "expanded_url": "https://x.com/kynnthed/status/2117770076157825132/video/1?s=46",
+              "media_key": "13_2117770055752597505",
+              "start": 33,
+              "url": "https://t.co/NA2XVpBe3S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118112507009130967",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2117770055752597505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 430,
+          "impression_count": 85925,
+          "like_count": 1862,
+          "quote_count": 7,
+          "reply_count": 29,
+          "retweet_count": 315
+        },
+        "reply_settings": "everyone",
+        "text": "MDS O MELHOR PORNO DO MUNDO VSF\n\nhttps://t.co/NA2XVpBe3S"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117770055752597505"
+          ]
+        },
+        "author_id": "1424582865753362438",
+        "conversation_id": "2117770076157825132",
+        "created_at": "2026-11-04T00:05:07.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T01:05:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117770076157825132"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IHV30BX8lc",
+              "end": 23,
+              "expanded_url": "https://x.com/Kynnthed/status/2117770076157825132/video/1",
+              "media_key": "13_2117770055752597505",
+              "start": 0,
+              "url": "https://t.co/IHV30BX8lc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117770076157825132",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2117770055752597505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1286,
+          "impression_count": 981584,
+          "like_count": 4677,
+          "quote_count": 42,
+          "reply_count": 38,
+          "retweet_count": 591
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/IHV30BX8lc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118312427133771992",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 157,
+          "like_count": 788,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 1019
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-07T10:50:14.000Z",
+        "description": "their ideal boyfriend is often a manga character.\ne l a / d e l a\na minor ! !\n #edtwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 85,
+                "start": 79,
+                "tag": "edtwt"
+              }
+            ]
+          }
+        },
+        "id": "1854476320203218944",
+        "is_identity_verified": false,
+        "location": "ed & vent - subtwt ",
+        "most_recent_tweet_id": "2118312414059831366",
+        "name": "mimi ( -3.11kg / 15kg ) 🦄🪽",
+        "pinned_tweet_id": "2110132248095641718",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1854476320203218944/1790901078",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105817867794968576/3-jxNGnK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 422,
+          "following_count": 423,
+          "like_count": 2489,
+          "listed_count": 4,
+          "media_count": 267,
+          "tweet_count": 2566
+        },
+        "url": "",
+        "username": "ismearlhear",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

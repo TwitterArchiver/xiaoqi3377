@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2118311296160645385",
+    "created_at": "2026-11-05T11:55:43.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T12:55:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118311296160645385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2049270848968953856",
+          "start": 3,
+          "username": "gutcigahakitai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118311296160645385",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 240
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117951570503713177",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gutcigahakitai: 死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死に…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2118311296160645385",
+        "created_at": "2026-11-05T11:55:43.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:55:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118311296160645385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2049270848968953856",
+              "start": 3,
+              "username": "gutcigahakitai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118311296160645385",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 240
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117951570503713177",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gutcigahakitai: 死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死に…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2049270848968953856",
+        "conversation_id": "2117951570503713177",
+        "created_at": "2026-11-04T12:06:18.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:06:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117951570503713177"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117951570503713177",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 50135,
+          "like_count": 644,
+          "quote_count": 11,
+          "reply_count": 19,
+          "retweet_count": 240
+        },
+        "reply_settings": "everyone",
+        "text": "死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい苦しい痛い死にたい消えたい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118311296160645385",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 157,
+          "like_count": 787,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 1017
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-28T23:36:12.000Z",
+        "description": "統合失調感情障害です\nこの垢はメモです。",
+        "id": "2049270848968953856",
+        "is_identity_verified": false,
+        "location": "なんかどっか",
+        "most_recent_tweet_id": "2118298805745684647",
+        "name": "(/ _ ; )",
+        "pinned_tweet_id": "2067903757397241914",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2049270848968953856/1782638176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2049272914500059136/tdiNaRnM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 697,
+          "following_count": 57,
+          "like_count": 9124,
+          "listed_count": 1,
+          "media_count": 22,
+          "tweet_count": 2139
+        },
+        "url": "",
+        "username": "gutcigahakitai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

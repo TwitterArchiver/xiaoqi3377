@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2120533274988867806",
+    "created_at": "2026-11-11T15:05:05.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T16:05:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120533274988867806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1913825717785448449",
+          "start": 3,
+          "username": "S1eepy_ovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120533274988867806",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 512
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119806716699455592",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @S1eepy_ovo: 你太爱我了好恐怖 那我回避吧\n你不爱我了好恐怖 那我焦虑吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2120533274988867806",
+        "created_at": "2026-11-11T15:05:05.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T16:05:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120533274988867806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1913825717785448449",
+              "start": 3,
+              "username": "S1eepy_ovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120533274988867806",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 512
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119806716699455592",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @S1eepy_ovo: 你太爱我了好恐怖 那我回避吧\n你不爱我了好恐怖 那我焦虑吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1913825717785448449",
+        "conversation_id": "2119806716699455592",
+        "created_at": "2026-11-09T14:58:00.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T15:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119806716699455592"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119806716699455592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 101,
+          "impression_count": 73112,
+          "like_count": 3349,
+          "quote_count": 64,
+          "reply_count": 131,
+          "retweet_count": 512
+        },
+        "reply_settings": "everyone",
+        "text": "你太爱我了好恐怖 那我回避吧\n你不爱我了好恐怖 那我焦虑吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120533274988867806",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 995,
+          "following_count": 157,
+          "like_count": 796,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1074
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-20T05:23:15.000Z",
+        "description": "isfp 我一直在乱想@Yyyyi1216",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 11,
+                "username": "Yyyyi1216"
+              }
+            ]
+          }
+        },
+        "id": "1913825717785448449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120524295826968979",
+        "name": "S1eepy_",
+        "pinned_tweet_id": "2099534696107626792",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1913825717785448449/1783873859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111146619261607936/-0xDzD3X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 236,
+          "like_count": 4691,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 1520
+        },
+        "url": "",
+        "username": "S1eepy_ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

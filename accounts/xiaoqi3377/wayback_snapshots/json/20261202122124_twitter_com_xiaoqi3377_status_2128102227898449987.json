@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2128066771643195740",
+    "created_at": "2026-12-02T12:21:24.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T13:21:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128102227898449987"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2125633970771484672",
+          "start": 0,
+          "username": "Rainyseasog"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128102227898449987",
+    "in_reply_to_user_id": "2125633970771484672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128094819377385487",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rainyseasog 谢谢！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2128066771643195740",
+        "created_at": "2026-12-02T12:21:24.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:21:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128102227898449987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2125633970771484672",
+              "start": 0,
+              "username": "Rainyseasog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128102227898449987",
+        "in_reply_to_user_id": "2125633970771484672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128094819377385487",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rainyseasog 谢谢！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2125633970771484672",
+        "conversation_id": "2128066771643195740",
+        "created_at": "2026-12-02T11:51:57.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T12:51:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128094819377385487"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128094819377385487",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128066771643195740",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 简直是神啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "单机中。。",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2128102227898449987",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1065,
+          "following_count": 155,
+          "like_count": 828,
+          "listed_count": 1,
+          "media_count": 99,
+          "tweet_count": 1117
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-25T16:54:21.000Z",
+        "description": "分享相対性理論的单曲《YOU & IDOL》https://t.co/VjiZR0VuVG (@网易云音乐)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "163cn.tv/blLxAIbW",
+                "end": 45,
+                "expanded_url": "https://163cn.tv/blLxAIbW",
+                "start": 22,
+                "url": "https://t.co/VjiZR0VuVG"
+              }
+            ]
+          }
+        },
+        "id": "2125633970771484672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128094819377385487",
+        "name": "彤",
+        "pinned_tweet_id": "2125643972462678247",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2125633970771484672/1796208106",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128077107066449920/bX4fXdoI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 3,
+          "like_count": 87,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 72
+        },
+        "url": "",
+        "username": "Rainyseasog",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

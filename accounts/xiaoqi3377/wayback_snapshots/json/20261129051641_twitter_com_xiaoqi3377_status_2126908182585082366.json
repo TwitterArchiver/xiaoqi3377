@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126204853760430080"
+      ],
+      "media_source_tweet_id": [
+        "2126212019200348432"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126908182585082366",
+    "created_at": "2026-11-29T05:16:41.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T06:16:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126908182585082366"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2114068908420591616",
+          "start": 3,
+          "username": "Rockrooks_mf"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NZRNelVj3B",
+          "end": 41,
+          "expanded_url": "https://x.com/Rockrooks_mf/status/2126212019200348432/video/1",
+          "media_key": "13_2126204853760430080",
+          "start": 18,
+          "url": "https://t.co/NZRNelVj3B"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126908182585082366",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "description": "",
+        "media_key": "13_2126204853760430080",
+        "title": ""
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8209
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126212019200348432",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rockrooks_mf: https://t.co/NZRNelVj3B"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12004,
+        "height": 488,
+        "media_key": "13_2126204853760430080",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126204853760430080/img/IapYcePYEzC41D2u.jpg",
+        "public_metrics": {
+          "view_count": 3190862
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126204853760430080/vid/avc1/490x270/mzTNkmkz6suBp9WA.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126204853760430080/vid/avc1/654x360/GxFbnabXE1ntprtY.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126204853760430080/vid/avc1/888x488/s5fYHcKQVwmE6CLs.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126204853760430080/pl/JWzIjNcyYY_C03oN.m3u8?tag=14"
+          }
+        ],
+        "width": 888
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126204853760430080"
+          ],
+          "media_source_tweet_id": [
+            "2126212019200348432"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126908182585082366",
+        "created_at": "2026-11-29T05:16:41.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:16:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126908182585082366"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2114068908420591616",
+              "start": 3,
+              "username": "Rockrooks_mf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NZRNelVj3B",
+              "end": 41,
+              "expanded_url": "https://x.com/Rockrooks_mf/status/2126212019200348432/video/1",
+              "media_key": "13_2126204853760430080",
+              "start": 18,
+              "url": "https://t.co/NZRNelVj3B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126908182585082366",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "description": "",
+            "media_key": "13_2126204853760430080",
+            "title": ""
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8209
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126212019200348432",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rockrooks_mf: https://t.co/NZRNelVj3B"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126204853760430080"
+          ]
+        },
+        "author_id": "2114068908420591616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126212019200348432",
+        "created_at": "2026-11-27T07:10:23.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:10:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126212019200348432"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NZRNelVj3B",
+              "end": 23,
+              "expanded_url": "https://x.com/Rockrooks_mf/status/2126212019200348432/video/1",
+              "media_key": "13_2126204853760430080",
+              "start": 0,
+              "url": "https://t.co/NZRNelVj3B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126212019200348432",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "description": "",
+            "media_key": "13_2126204853760430080",
+            "title": ""
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23822,
+          "impression_count": 6358060,
+          "like_count": 95282,
+          "quote_count": 638,
+          "reply_count": 696,
+          "retweet_count": 8209
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/NZRNelVj3B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126908182585082366",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1064,
+          "following_count": 155,
+          "like_count": 828,
+          "listed_count": 1,
+          "media_count": 105,
+          "tweet_count": 1114
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T18:58:40.000Z",
+        "description": "https://t.co/UIU0CsXzbO\nhttps://t.co/UnoKA1oM98",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tinyurl.com/bdeb8jju",
+                "end": 23,
+                "expanded_url": "https://tinyurl.com/bdeb8jju",
+                "start": 0,
+                "url": "https://t.co/UIU0CsXzbO"
+              },
+              {
+                "display_url": "x.com/i/lists/208254…",
+                "end": 47,
+                "expanded_url": "https://x.com/i/lists/2082544906464075807",
+                "start": 24,
+                "url": "https://t.co/UnoKA1oM98"
+              }
+            ]
+          }
+        },
+        "id": "2114068908420591616",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126212019200348432",
+        "name": "Noah Brooks",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114069086275829760/6n5s6PKC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 607,
+          "following_count": 4,
+          "like_count": 27,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 38
+        },
+        "url": "",
+        "username": "Rockrooks_mf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2129606498129150184",
+    "created_at": "2026-12-06T15:58:49.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T16:58:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129606498129150184"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/v4jamesyeah_/s…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/v4jamesyeah_/status/2129419491042013518",
+          "start": 7,
+          "url": "https://t.co/yTxAS0gUqF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129606498129150184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129419491042013518",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我老公就这样 https://t.co/yTxAS0gUqF"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2129606498129150184",
+        "created_at": "2026-12-06T15:58:49.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:58:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129606498129150184"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/v4jamesyeah_/s…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/v4jamesyeah_/status/2129419491042013518",
+              "start": 7,
+              "url": "https://t.co/yTxAS0gUqF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129606498129150184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129419491042013518",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我老公就这样 https://t.co/yTxAS0gUqF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033210921586425856",
+        "conversation_id": "2129419491042013518",
+        "created_at": "2026-12-06T03:35:44.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:35:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129419491042013518"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129419491042013518",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 86273,
+          "like_count": 1432,
+          "quote_count": 27,
+          "reply_count": 112,
+          "retweet_count": 120
+        },
+        "reply_settings": "everyone",
+        "text": "请爱上一个真正爱你的人，一个耐心等待你消息的人，一个即使在你的情绪失控时也能理解你的人，一个在争吵后仍然会和你交谈，会看到你的脆弱和情绪，但依然选择你的人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2129606498129150184",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1082,
+          "following_count": 155,
+          "like_count": 843,
+          "listed_count": 1,
+          "media_count": 112,
+          "tweet_count": 1173
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-15T15:59:12.000Z",
+        "description": "你可以不扎人，但身上必须有刺\n（我只是个看到好的文案就复制过来发的人类呀 很少看私信 没看到消息的话抱歉啦",
+        "id": "2033210921586425856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129472750423322759",
+        "name": "灭建国",
+        "pinned_tweet_id": "2125640401709355484",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033210921586425856/1795246918",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118903170395185152/_6Ji4ida_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10850,
+          "following_count": 1334,
+          "like_count": 2984,
+          "listed_count": 3,
+          "media_count": 46,
+          "tweet_count": 2591
+        },
+        "url": "",
+        "username": "v4JameSyeah_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

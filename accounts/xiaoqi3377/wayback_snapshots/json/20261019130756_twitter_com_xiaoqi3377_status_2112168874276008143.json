@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2112168874276008143",
+    "created_at": "2026-10-19T13:07:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:07:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112168874276008143"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1408060130285920257",
+          "start": 3,
+          "username": "Akiraoo3i5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112168874276008143",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111864019208557008",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Akiraoo3i5: 为什么你总是在独自坚持 一个人做完所有事情呢 这并不是真正的独立啊 明明已经很疲惫了也要强撑着装作没关系 我真的有明白你的小心翼翼和酸楚  力所能及的事我会尽可能帮忙分担的 深夜凌晨翻涌的心事我也会努力帮忙抚平的 如果可以的话 试着依赖我吧 我永…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2112168874276008143",
+        "created_at": "2026-10-19T13:07:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:07:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112168874276008143"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1408060130285920257",
+              "start": 3,
+              "username": "Akiraoo3i5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112168874276008143",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111864019208557008",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Akiraoo3i5: 为什么你总是在独自坚持 一个人做完所有事情呢 这并不是真正的独立啊 明明已经很疲惫了也要强撑着装作没关系 我真的有明白你的小心翼翼和酸楚  力所能及的事我会尽可能帮忙分担的 深夜凌晨翻涌的心事我也会努力帮忙抚平的 如果可以的话 试着依赖我吧 我永…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1408060130285920257",
+        "conversation_id": "2111864019208557008",
+        "created_at": "2026-10-18T16:56:33.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:56:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111864019208557008"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111864019208557008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3180,
+          "like_count": 139,
+          "quote_count": 0,
+          "reply_count": 21,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "为什么你总是在独自坚持 一个人做完所有事情呢 这并不是真正的独立啊 明明已经很疲惫了也要强撑着装作没关系 我真的有明白你的小心翼翼和酸楚  力所能及的事我会尽可能帮忙分担的 深夜凌晨翻涌的心事我也会努力帮忙抚平的 如果可以的话 试着依赖我吧 我永远在呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112168874276008143",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 160,
+          "like_count": 805,
+          "listed_count": 0,
+          "media_count": 154,
+          "tweet_count": 992
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-24T13:51:17.000Z",
+        "description": "",
+        "id": "1408060130285920257",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2112112071521534304",
+        "name": "アキラ",
+        "pinned_tweet_id": "2109619736392929323",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1408060130285920257/1784581126",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104849816446730240/p85zKIUT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 389,
+          "following_count": 479,
+          "like_count": 7725,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 2895
+        },
+        "url": "",
+        "username": "Akiraoo3i5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

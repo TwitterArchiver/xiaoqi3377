@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2124343410136080685",
+    "created_at": "2026-11-22T03:34:59.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T04:34:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124345872205189166"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2068186702502580224",
+          "start": 0,
+          "username": "Yangyaneo9a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124345872205189166",
+    "in_reply_to_user_id": "2068186702502580224",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124345834645119013",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yangyaneo9a 好！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2124343410136080685",
+        "created_at": "2026-11-22T03:34:59.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:34:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124345872205189166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2068186702502580224",
+              "start": 0,
+              "username": "Yangyaneo9a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124345872205189166",
+        "in_reply_to_user_id": "2068186702502580224",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124345834645119013",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yangyaneo9a 好！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068186702502580224",
+        "conversation_id": "2124343410136080685",
+        "created_at": "2026-11-22T03:34:50.000Z",
+        "display_text_range": [
+          12,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:34:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124345834645119013"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124345834645119013",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124345669439901813",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 那就好好躺着休息休息老师 听听白噪音或者舒缓的音乐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124345872205189166",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1072,
+          "following_count": 155,
+          "like_count": 825,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 1084
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T04:20:09.000Z",
+        "description": "順期自然或許也不錯 也會懷念也會哭泣\n喜欢的主播：@iiTvTzcc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 25,
+                "username": "iiTvTzcc"
+              }
+            ]
+          }
+        },
+        "id": "2068186702502580224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124345834645119013",
+        "name": "YY",
+        "pinned_tweet_id": "2120043917903368329",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068186702502580224/1787487676",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123304330786918400/VaMccntD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 87,
+          "like_count": 1681,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 847
+        },
+        "url": "",
+        "username": "Yangyaneo9a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

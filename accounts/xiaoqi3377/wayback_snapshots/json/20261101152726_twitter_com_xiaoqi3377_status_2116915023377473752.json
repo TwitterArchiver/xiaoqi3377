@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116902476549120000"
+      ],
+      "media_source_tweet_id": [
+        "2116902481452261847"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2116915023377473752",
+    "created_at": "2026-11-01T15:27:26.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:27:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116915023377473752"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1704603138773458944",
+          "start": 3,
+          "username": "bdemgmr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vRtAHhIdfQ",
+          "end": 46,
+          "expanded_url": "https://x.com/bdemgmr/status/2116902481452261847/photo/1",
+          "media_key": "3_2116902476549120000",
+          "start": 23,
+          "url": "https://t.co/vRtAHhIdfQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116915023377473752",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2116902476549120000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1567
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116902481452261847",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @bdemgmr: 한국인의 쫀득사랑 https://t.co/vRtAHhIdfQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 701,
+        "media_key": "3_2116902476549120000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWC_lira4AA8r6U.jpg",
+        "width": 432
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116902476549120000"
+          ],
+          "media_source_tweet_id": [
+            "2116902481452261847"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2116915023377473752",
+        "created_at": "2026-11-01T15:27:26.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:27:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116915023377473752"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1704603138773458944",
+              "start": 3,
+              "username": "bdemgmr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vRtAHhIdfQ",
+              "end": 46,
+              "expanded_url": "https://x.com/bdemgmr/status/2116902481452261847/photo/1",
+              "media_key": "3_2116902476549120000",
+              "start": 23,
+              "url": "https://t.co/vRtAHhIdfQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116915023377473752",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2116902476549120000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1567
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116902481452261847",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @bdemgmr: 한국인의 쫀득사랑 https://t.co/vRtAHhIdfQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116902476549120000"
+          ]
+        },
+        "author_id": "1704603138773458944",
+        "conversation_id": "2116902481452261847",
+        "created_at": "2026-11-01T14:37:36.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:37:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116902481452261847"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vRtAHhIdfQ",
+              "end": 33,
+              "expanded_url": "https://x.com/bdemgmr/status/2116902481452261847/photo/1",
+              "media_key": "3_2116902476549120000",
+              "start": 10,
+              "url": "https://t.co/vRtAHhIdfQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116902481452261847",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2116902476549120000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 92,
+          "impression_count": 98938,
+          "like_count": 2453,
+          "quote_count": 261,
+          "reply_count": 0,
+          "retweet_count": 1567
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "한국인의 쫀득사랑 https://t.co/vRtAHhIdfQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116915023377473752",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 984,
+          "following_count": 156,
+          "like_count": 787,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 999
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-20T21:07:28.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/bdemgmr",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/bdemgmr",
+                "start": 0,
+                "url": "https://t.co/eBkYrjPxaP"
+              }
+            ]
+          }
+        },
+        "id": "1704603138773458944",
+        "is_identity_verified": false,
+        "location": "bdemgmr@naver.com",
+        "most_recent_tweet_id": "2116902553636192378",
+        "name": "짤쓸사람",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907094996895055872/d20VmzdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 493375,
+          "following_count": 1,
+          "like_count": 171,
+          "listed_count": 344,
+          "media_count": 362,
+          "tweet_count": 413
+        },
+        "url": "https://t.co/eBkYrjPxaP",
+        "username": "bdemgmr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

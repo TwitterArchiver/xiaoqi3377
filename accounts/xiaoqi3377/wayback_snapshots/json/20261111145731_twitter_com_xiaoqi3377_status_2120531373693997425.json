@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120047586350678016"
+      ],
+      "media_source_tweet_id": [
+        "2120047597998285186"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2120531373693997425",
+    "created_at": "2026-11-11T14:57:31.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T15:57:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120531373693997425"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1336936021263433728",
+          "start": 3,
+          "username": "BlueSk9213"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xR8nvblhYg",
+          "end": 47,
+          "expanded_url": "https://x.com/BlueSk9213/status/2120047597998285186/photo/1",
+          "media_key": "3_2120047586350678016",
+          "start": 24,
+          "url": "https://t.co/xR8nvblhYg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120531373693997425",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120047586350678016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120047597998285186",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BlueSk9213: ？？？\n卧槽？ https://t.co/xR8nvblhYg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1118,
+        "media_key": "3_2120047586350678016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvsDBtbQAAOICz.jpg",
+        "width": 1284
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120047586350678016"
+          ],
+          "media_source_tweet_id": [
+            "2120047597998285186"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2120531373693997425",
+        "created_at": "2026-11-11T14:57:31.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:57:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120531373693997425"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1336936021263433728",
+              "start": 3,
+              "username": "BlueSk9213"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xR8nvblhYg",
+              "end": 47,
+              "expanded_url": "https://x.com/BlueSk9213/status/2120047597998285186/photo/1",
+              "media_key": "3_2120047586350678016",
+              "start": 24,
+              "url": "https://t.co/xR8nvblhYg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120531373693997425",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120047586350678016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120047597998285186",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BlueSk9213: ？？？\n卧槽？ https://t.co/xR8nvblhYg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120047586350678016"
+          ]
+        },
+        "author_id": "1336936021263433728",
+        "conversation_id": "2120047597998285186",
+        "created_at": "2026-11-10T06:55:10.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T07:55:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120047597998285186"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xR8nvblhYg",
+              "end": 31,
+              "expanded_url": "https://x.com/BlueSk9213/status/2120047597998285186/photo/1",
+              "media_key": "3_2120047586350678016",
+              "start": 8,
+              "url": "https://t.co/xR8nvblhYg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120047597998285186",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120047586350678016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 19246,
+          "like_count": 1323,
+          "quote_count": 7,
+          "reply_count": 29,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "？？？\n卧槽？ https://t.co/xR8nvblhYg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120531373693997425",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 995,
+          "following_count": 157,
+          "like_count": 796,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1073
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-10T07:29:29.000Z",
+        "description": "优秀段子手 神评师\n\n纯正沙雕 X友幸运星\n\n关注我的全部通关",
+        "id": "1336936021263433728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120529798976221431",
+        "name": "Blue Sky",
+        "pinned_tweet_id": "2119096473136877680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1336936021263433728/1778695454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112931530977038336/gYWqW74b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4357,
+          "following_count": 4856,
+          "like_count": 10806,
+          "listed_count": 1,
+          "media_count": 382,
+          "tweet_count": 8466
+        },
+        "url": "",
+        "username": "BlueSk9213",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

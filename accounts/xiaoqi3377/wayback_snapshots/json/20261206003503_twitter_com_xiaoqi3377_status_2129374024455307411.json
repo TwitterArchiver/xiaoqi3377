@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2129253550245199895",
+    "created_at": "2026-12-06T00:35:03.000Z",
+    "display_text_range": [
+      13,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T01:35:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129374024455307411"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1667350593919393793",
+          "start": 0,
+          "username": "cjiajiagame"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129374024455307411",
+    "in_reply_to_user_id": "1667350593919393793",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129362531894591802",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cjiajiagame 太难了。 成为朋友的概率太低了。到底该怎么在人海里和另一个人看对眼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2129253550245199895",
+        "created_at": "2026-12-06T00:35:03.000Z",
+        "display_text_range": [
+          13,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T01:35:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129374024455307411"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1667350593919393793",
+              "start": 0,
+              "username": "cjiajiagame"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129374024455307411",
+        "in_reply_to_user_id": "1667350593919393793",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129362531894591802",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cjiajiagame 太难了。 成为朋友的概率太低了。到底该怎么在人海里和另一个人看对眼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1667350593919393793",
+        "conversation_id": "2129253550245199895",
+        "created_at": "2026-12-05T23:49:23.000Z",
+        "display_text_range": [
+          12,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T00:49:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129362531894591802"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129362531894591802",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129253550245199895",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 很简单，我个人觉得人之间完全相互理解不可能，越深的羁绊所需要的求同存异就越多。那些酒肉朋友，恐怕只是在玩的时候才叫朋友，没有羁绊也没有意义。我觉得交了心的，很亲密的才能算朋友。暂时没有朋友也没关系！总有机会遇到！或者暂时和自己为友也不错！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2129374024455307411",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1079,
+          "following_count": 155,
+          "like_count": 838,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 1166
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-10T01:59:04.000Z",
+        "description": "🇨🇳 INFP-T 16y boy \nChinese 🆗 English 🆗\naka Alex Born on April 7",
+        "id": "1667350593919393793",
+        "is_identity_verified": false,
+        "location": "Inner Mongolia",
+        "most_recent_tweet_id": "2129372804630089895",
+        "name": "Cjiajiagame",
+        "pinned_tweet_id": "1900410175355515220",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1667350593919393793/1707721945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1667350726165790720/LH2xeSMo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 39,
+          "like_count": 373,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 107
+        },
+        "url": "",
+        "username": "cjiajiagame",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

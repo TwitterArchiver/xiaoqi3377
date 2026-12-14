@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2122230083654136103",
+    "created_at": "2026-11-16T07:27:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:27:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122230083654136103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2120798178530537472",
+          "start": 3,
+          "username": "YuCholeax1d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122230083654136103",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 386
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121787895120035950",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YuCholeax1d: 什么都可以删掉，第一次互相表达想念时兴奋的瞬间能删掉吗，第一次互叫对方亲密昵称时的紧张感能删掉吗，第一次说晚安的幸福感能删掉吗，第一次聊到深夜想象的以后能删掉吗，第一次发现自己离不开你的依赖感能删掉吗，那些一次次被消耗真心的瞬间能删掉吗，曾经的…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2122230083654136103",
+        "created_at": "2026-11-16T07:27:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:27:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122230083654136103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2120798178530537472",
+              "start": 3,
+              "username": "YuCholeax1d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122230083654136103",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 386
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121787895120035950",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YuCholeax1d: 什么都可以删掉，第一次互相表达想念时兴奋的瞬间能删掉吗，第一次互叫对方亲密昵称时的紧张感能删掉吗，第一次说晚安的幸福感能删掉吗，第一次聊到深夜想象的以后能删掉吗，第一次发现自己离不开你的依赖感能删掉吗，那些一次次被消耗真心的瞬间能删掉吗，曾经的…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2120798178530537472",
+        "conversation_id": "2121787895120035950",
+        "created_at": "2026-11-15T02:10:29.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:10:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121787895120035950"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121787895120035950",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 192,
+          "impression_count": 41943,
+          "like_count": 1982,
+          "quote_count": 47,
+          "reply_count": 66,
+          "retweet_count": 386
+        },
+        "reply_settings": "everyone",
+        "text": "什么都可以删掉，第一次互相表达想念时兴奋的瞬间能删掉吗，第一次互叫对方亲密昵称时的紧张感能删掉吗，第一次说晚安的幸福感能删掉吗，第一次聊到深夜想象的以后能删掉吗，第一次发现自己离不开你的依赖感能删掉吗，那些一次次被消耗真心的瞬间能删掉吗，曾经的点点滴滴都能删掉吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122230083654136103",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 995,
+          "following_count": 156,
+          "like_count": 794,
+          "listed_count": 0,
+          "media_count": 104,
+          "tweet_count": 1080
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-12T08:38:07.000Z",
+        "description": "不聊骚不卡泡不约炮",
+        "id": "2120798178530537472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121970224501244404",
+        "name": "总是很在意",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120798178530537472/1794618109",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121865387914805249/WxxFbfXR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 78,
+          "following_count": 16,
+          "like_count": 413,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 164
+        },
+        "url": "",
+        "username": "YuCholeax1d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

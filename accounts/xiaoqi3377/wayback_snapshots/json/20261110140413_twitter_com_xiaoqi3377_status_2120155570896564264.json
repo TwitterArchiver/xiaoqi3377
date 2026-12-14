@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2120155570896564264",
+    "created_at": "2026-11-10T14:04:13.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T15:04:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120155570896564264"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1671228770030583822",
+          "start": 3,
+          "username": "maynkydvv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120155570896564264",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8466
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119846771870621969",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @maynkydvv: half of Twitter wants to fuck, the other half wants to die"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2120155570896564264",
+        "created_at": "2026-11-10T14:04:13.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T15:04:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120155570896564264"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1671228770030583822",
+              "start": 3,
+              "username": "maynkydvv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120155570896564264",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8466
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119846771870621969",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @maynkydvv: half of Twitter wants to fuck, the other half wants to die"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1671228770030583822",
+        "conversation_id": "2119846771870621969",
+        "created_at": "2026-11-09T17:37:09.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T18:37:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119846771870621969"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119846771870621969",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1161,
+          "impression_count": 756477,
+          "like_count": 44712,
+          "quote_count": 1426,
+          "reply_count": 633,
+          "retweet_count": 8466
+        },
+        "reply_settings": "everyone",
+        "text": "half of Twitter wants to fuck, the other half wants to die"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120155570896564264",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 996,
+          "following_count": 157,
+          "like_count": 793,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 1056
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-20T18:50:00.000Z",
+        "description": "",
+        "id": "1671228770030583822",
+        "is_identity_verified": false,
+        "location": "Noida ",
+        "most_recent_tweet_id": "2120150788479840443",
+        "name": "mayank",
+        "pinned_tweet_id": "1885882735098552484",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671228770030583822/1749092416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117085594585333760/7vhj7ela_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14875,
+          "following_count": 2102,
+          "like_count": 115440,
+          "listed_count": 10,
+          "media_count": 2081,
+          "tweet_count": 60733
+        },
+        "url": "",
+        "username": "maynkydvv",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2118306381694673319",
+    "created_at": "2026-11-05T11:36:12.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T12:36:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118306381694673319"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2099857465261395968",
+          "start": 3,
+          "username": "iYanmmye"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118306381694673319",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 71
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118009971233415386",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iYanmmye: 那天你把我抱得那么紧 我以为我们的心也在一起了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2118306381694673319",
+        "created_at": "2026-11-05T11:36:12.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:36:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118306381694673319"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2099857465261395968",
+              "start": 3,
+              "username": "iYanmmye"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118306381694673319",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 71
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118009971233415386",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iYanmmye: 那天你把我抱得那么紧 我以为我们的心也在一起了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099857465261395968",
+        "conversation_id": "2118009971233415386",
+        "created_at": "2026-11-04T15:58:22.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T16:58:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118009971233415386"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118009971233415386",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 8064,
+          "like_count": 384,
+          "quote_count": 4,
+          "reply_count": 17,
+          "retweet_count": 71
+        },
+        "reply_settings": "everyone",
+        "text": "那天你把我抱得那么紧 我以为我们的心也在一起了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118306381694673319",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 157,
+          "like_count": 787,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 1015
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-15T13:47:22.000Z",
+        "description": "分享一些碎碎念，喜欢和人聊天，欢迎打扰！可以互fo哟。不讨论黄色内容。是个手控。不喜欢被冒犯。我爱钱…",
+        "id": "2099857465261395968",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2118257085897183449",
+        "name": "我爆发了",
+        "pinned_tweet_id": "2109578354961842615",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099857465261395968/1790054337",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109522859152588800/5h93cOJ3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 310,
+          "like_count": 3029,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 1155
+        },
+        "url": "",
+        "username": "iYanmmye",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

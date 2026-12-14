@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120522416476819456"
+      ],
+      "media_source_tweet_id": [
+        "2120522440598331458"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120647946995986463",
+    "created_at": "2026-11-11T22:40:44.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T23:40:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120647946995986463"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1852742539880882176",
+          "start": 3,
+          "username": "m3sae"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GzbmBVv9Yz",
+          "end": 34,
+          "expanded_url": "https://x.com/m3sae/status/2120522440598331458/video/1",
+          "media_key": "13_2120522416476819456",
+          "start": 11,
+          "url": "https://t.co/GzbmBVv9Yz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120647946995986463",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2120522416476819456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 305
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120522440598331458",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @m3sae: https://t.co/GzbmBVv9Yz"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20387,
+        "height": 720,
+        "media_key": "13_2120522416476819456",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120522416476819456/img/h_nb4RvwOtmMeW-d.jpg",
+        "public_metrics": {
+          "view_count": 28080
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120522416476819456/vid/avc1/360x270/dWc149BhNl12roVi.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120522416476819456/vid/avc1/480x360/S00pRbcwDjiFmbyo.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120522416476819456/vid/avc1/960x720/vIHZJieyu6Uopfk1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120522416476819456/pl/9mk1L7cA7cr0ZBXq.m3u8"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120522416476819456"
+          ],
+          "media_source_tweet_id": [
+            "2120522440598331458"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120647946995986463",
+        "created_at": "2026-11-11T22:40:44.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T23:40:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120647946995986463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1852742539880882176",
+              "start": 3,
+              "username": "m3sae"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GzbmBVv9Yz",
+              "end": 34,
+              "expanded_url": "https://x.com/m3sae/status/2120522440598331458/video/1",
+              "media_key": "13_2120522416476819456",
+              "start": 11,
+              "url": "https://t.co/GzbmBVv9Yz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120647946995986463",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2120522416476819456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 305
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120522440598331458",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @m3sae: https://t.co/GzbmBVv9Yz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120522416476819456"
+          ]
+        },
+        "author_id": "1852742539880882176",
+        "conversation_id": "2120522440598331458",
+        "created_at": "2026-11-11T14:22:01.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:22:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120522440598331458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GzbmBVv9Yz",
+              "end": 23,
+              "expanded_url": "https://x.com/m3sae/status/2120522440598331458/video/1",
+              "media_key": "13_2120522416476819456",
+              "start": 0,
+              "url": "https://t.co/GzbmBVv9Yz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120522440598331458",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2120522416476819456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 161,
+          "impression_count": 51262,
+          "like_count": 1037,
+          "quote_count": 86,
+          "reply_count": 7,
+          "retweet_count": 305
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/GzbmBVv9Yz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120647946995986463",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 996,
+          "following_count": 158,
+          "like_count": 796,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 1076
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-02T16:00:29.000Z",
+        "description": "우린 끝이야.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/m3sae",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/m3sae",
+                "start": 0,
+                "url": "https://t.co/4hVLdJZTPz"
+              }
+            ]
+          }
+        },
+        "id": "1852742539880882176",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120578315232969150",
+        "name": "대음순을펄럭이며날아가다추락하는미친새끼야(트친들을꼬시기위해애교부리기🎵/오줌냄새나는소추)",
+        "pinned_tweet_id": "2117961256598716609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1852742539880882176/1790659975",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116582254759800832/pTKLU3Y8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 207,
+          "following_count": 151,
+          "like_count": 3761,
+          "listed_count": 1,
+          "media_count": 201,
+          "tweet_count": 4608
+        },
+        "url": "https://t.co/4hVLdJZTPz",
+        "username": "m3sae",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

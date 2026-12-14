@@ -1,0 +1,209 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2122963159317389813",
+    "created_at": "2026-11-18T08:00:34.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T09:00:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122963159317389813"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/xiaoqi3377/sta…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/xiaoqi3377/status/2122882956406804727",
+          "start": 8,
+          "url": "https://t.co/xGPGSGKeBG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122963159317389813",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122882956406804727",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谢谢大家！！！ https://t.co/xGPGSGKeBG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122882940694896641",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXX-yXvbIAEsTBl.jpg",
+        "width": 1424
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2122963159317389813",
+        "created_at": "2026-11-18T08:00:34.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:00:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122963159317389813"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xiaoqi3377/sta…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/xiaoqi3377/status/2122882956406804727",
+              "start": 8,
+              "url": "https://t.co/xGPGSGKeBG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122963159317389813",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122882956406804727",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谢谢大家！！！ https://t.co/xGPGSGKeBG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122882940694896641"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2122882956406804727",
+        "created_at": "2026-11-18T02:41:52.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T03:41:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122882956406804727"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jhgeXq43n4",
+              "end": 46,
+              "expanded_url": "https://x.com/xiaoqi3377/status/2122882956406804727/photo/1",
+              "media_key": "3_2122882940694896641",
+              "start": 23,
+              "url": "https://t.co/jhgeXq43n4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122882956406804727",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122882940694896641"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 2254,
+          "like_count": 158,
+          "quote_count": 0,
+          "reply_count": 43,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "有成为厉害的大人吗。20岁生日快乐。祝我自己 https://t.co/jhgeXq43n4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122963159317389813",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2105692395627331643",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1002,
+          "following_count": 156,
+          "like_count": 808,
+          "listed_count": 0,
+          "media_count": 102,
+          "tweet_count": 1068
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

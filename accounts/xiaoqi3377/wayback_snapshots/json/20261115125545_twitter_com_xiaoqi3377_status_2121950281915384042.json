@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121784358080221184"
+      ],
+      "media_source_tweet_id": [
+        "2121784366481408071"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2121950281915384042",
+    "created_at": "2026-11-15T12:55:45.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T13:55:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121950281915384042"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2053050796171005952",
+          "start": 3,
+          "username": "hika_kase"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UainlzGygH",
+          "end": 46,
+          "expanded_url": "https://x.com/hika_kase/status/2121784366481408071/photo/1",
+          "media_key": "3_2121784358080221184",
+          "start": 23,
+          "url": "https://t.co/UainlzGygH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121950281915384042",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121784358080221184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 262
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121784366481408071",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hika_kase: 追憶に葬られる https://t.co/UainlzGygH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1815,
+        "media_key": "3_2121784358080221184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIXoclaEAApC2o.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121784358080221184"
+          ],
+          "media_source_tweet_id": [
+            "2121784366481408071"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2121950281915384042",
+        "created_at": "2026-11-15T12:55:45.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121950281915384042"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2053050796171005952",
+              "start": 3,
+              "username": "hika_kase"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UainlzGygH",
+              "end": 46,
+              "expanded_url": "https://x.com/hika_kase/status/2121784366481408071/photo/1",
+              "media_key": "3_2121784358080221184",
+              "start": 23,
+              "url": "https://t.co/UainlzGygH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121950281915384042",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121784358080221184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 262
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121784366481408071",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hika_kase: 追憶に葬られる https://t.co/UainlzGygH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121784358080221184"
+          ]
+        },
+        "author_id": "2053050796171005952",
+        "conversation_id": "2121784366481408071",
+        "created_at": "2026-11-15T01:56:28.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T02:56:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121784366481408071"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UainlzGygH",
+              "end": 31,
+              "expanded_url": "https://x.com/hika_kase/status/2121784366481408071/photo/1",
+              "media_key": "3_2121784358080221184",
+              "start": 8,
+              "url": "https://t.co/UainlzGygH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121784366481408071",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121784358080221184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 317,
+          "impression_count": 19091,
+          "like_count": 3158,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 262
+        },
+        "reply_settings": "everyone",
+        "text": "追憶に葬られる https://t.co/UainlzGygH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121950281915384042",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2117155088536060129",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 998,
+          "following_count": 156,
+          "like_count": 794,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 1078
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T09:54:33.000Z",
+        "description": "ひか 創作\n無断使用•転載•AI学習禁止\n別名義@10kase01\nらくがき@hika_hika01",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "10kase01"
+              },
+              {
+                "end": 50,
+                "start": 38,
+                "username": "hika_hika01"
+              }
+            ]
+          }
+        },
+        "id": "2053050796171005952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121784366481408071",
+        "name": "飛花",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053050796171005952/1788147275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120079294483550208/y1MX-wK-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1807,
+          "following_count": 13,
+          "like_count": 867,
+          "listed_count": 13,
+          "media_count": 66,
+          "tweet_count": 120
+        },
+        "url": "",
+        "username": "hika_kase",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

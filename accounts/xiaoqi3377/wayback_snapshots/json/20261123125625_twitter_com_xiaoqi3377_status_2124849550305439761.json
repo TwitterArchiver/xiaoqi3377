@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2124714496631714151",
+    "created_at": "2026-11-23T12:56:25.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T13:56:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124849550305439761"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2108404679516602368",
+          "start": 0,
+          "username": "XyzouKKSK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124849550305439761",
+    "in_reply_to_user_id": "2108404679516602368",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124832692927971740",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XyzouKKSK 58"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2124714496631714151",
+        "created_at": "2026-11-23T12:56:25.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:56:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124849550305439761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2108404679516602368",
+              "start": 0,
+              "username": "XyzouKKSK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124849550305439761",
+        "in_reply_to_user_id": "2108404679516602368",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124832692927971740",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XyzouKKSK 58"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2108404679516602368",
+        "conversation_id": "2124714496631714151",
+        "created_at": "2026-11-23T11:49:26.000Z",
+        "display_text_range": [
+          12,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:49:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124832692927971740"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124832692927971740",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124714496631714151",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 不仅智商高，进化后也是一把好手，能康苍响🤤"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124849550305439761",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1070,
+          "following_count": 154,
+          "like_count": 823,
+          "listed_count": 1,
+          "media_count": 98,
+          "tweet_count": 1087
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-09T03:52:13.000Z",
+        "description": "",
+        "id": "2108404679516602368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124834636148961376",
+        "name": "Xyzou",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2108404679516602368/1791569400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108620940645158912/OrYQi-Hk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 430,
+          "like_count": 505,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 135
+        },
+        "url": "",
+        "username": "XyzouKKSK",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

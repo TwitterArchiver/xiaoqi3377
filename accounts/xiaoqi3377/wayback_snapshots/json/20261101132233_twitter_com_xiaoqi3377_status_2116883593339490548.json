@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2116883593339490548",
+    "created_at": "2026-11-01T13:22:33.000Z",
+    "display_text_range": [
+      0,
+      121
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T14:22:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116883593339490548"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2045712305426444288",
+          "start": 3,
+          "username": "LinRan14810"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116883593339490548",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116800352808731054",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LinRan14810: 如果我喜欢你，你正好也喜欢我，我会看见你哭的时候把你拥入我的怀抱再吻去你眼睫的泪水，告诉你不要哭，一切都有我呢。如果我喜欢你，你不喜欢我的话，我会轻拍你的背给你纸巾让你擦去眼泪，一直陪着你，直到你不伤心为止。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2116883593339490548",
+        "created_at": "2026-11-01T13:22:33.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:22:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116883593339490548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2045712305426444288",
+              "start": 3,
+              "username": "LinRan14810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116883593339490548",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116800352808731054",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LinRan14810: 如果我喜欢你，你正好也喜欢我，我会看见你哭的时候把你拥入我的怀抱再吻去你眼睫的泪水，告诉你不要哭，一切都有我呢。如果我喜欢你，你不喜欢我的话，我会轻拍你的背给你纸巾让你擦去眼泪，一直陪着你，直到你不伤心为止。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2045712305426444288",
+        "conversation_id": "2116800352808731054",
+        "created_at": "2026-11-01T07:51:47.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T08:51:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116800352808731054"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116800352808731054",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 3023,
+          "like_count": 135,
+          "quote_count": 3,
+          "reply_count": 1,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "如果我喜欢你，你正好也喜欢我，我会看见你哭的时候把你拥入我的怀抱再吻去你眼睫的泪水，告诉你不要哭，一切都有我呢。如果我喜欢你，你不喜欢我的话，我会轻拍你的背给你纸巾让你擦去眼泪，一直陪着你，直到你不伤心为止。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116883593339490548",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 981,
+          "following_count": 156,
+          "like_count": 785,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 985
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-19T03:53:31.000Z",
+        "description": "只爱发碎碎念，我是女孩子\n可以叫我猪猪  也可以和我聊天\n谢谢你们发现我  你们都可爱(◍꒪꒳꒪◍)՞\n匿名提问https://t.co/ICkvUUHlc7",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/linran14810/bit",
+                "end": 79,
+                "expanded_url": "https://ngl.link/linran14810/bit",
+                "start": 56,
+                "url": "https://t.co/ICkvUUHlc7"
+              }
+            ]
+          }
+        },
+        "id": "2045712305426444288",
+        "is_identity_verified": false,
+        "location": "挪威",
+        "most_recent_tweet_id": "2116807274903830820",
+        "name": "我只是一只猪",
+        "pinned_tweet_id": "2109138719923949887",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045712305426444288/1791680391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109086545445560321/Zrlnz_BN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1052,
+          "following_count": 71,
+          "like_count": 753,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 248
+        },
+        "url": "",
+        "username": "LinRan14810",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

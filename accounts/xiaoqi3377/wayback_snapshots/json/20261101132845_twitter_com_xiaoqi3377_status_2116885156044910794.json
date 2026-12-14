@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2116885156044910794",
+    "created_at": "2026-11-01T13:28:45.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T14:28:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116885156044910794"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1409564127916224512",
+          "start": 3,
+          "username": "VgWgypKER24wJEX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116885156044910794",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116573925253754971",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @VgWgypKER24wJEX: 我们刚认识的时候 那时候我们多好啊 说话毫无顾忌 发不完的消息 聊不完的话题 凌晨也不觉得困 我还常常和朋友炫耀你 听到你的名字都会开心好久 我深知我们已经回不去了 我们早就不是彼此记忆中的人了想到我们曾经也为对方流过泪 这就足够了 我…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2116885156044910794",
+        "created_at": "2026-11-01T13:28:45.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T14:28:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116885156044910794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1409564127916224512",
+              "start": 3,
+              "username": "VgWgypKER24wJEX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116885156044910794",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116573925253754971",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @VgWgypKER24wJEX: 我们刚认识的时候 那时候我们多好啊 说话毫无顾忌 发不完的消息 聊不完的话题 凌晨也不觉得困 我还常常和朋友炫耀你 听到你的名字都会开心好久 我深知我们已经回不去了 我们早就不是彼此记忆中的人了想到我们曾经也为对方流过泪 这就足够了 我…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1409564127916224512",
+        "conversation_id": "2116573925253754971",
+        "created_at": "2026-10-31T16:52:02.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:52:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116573925253754971"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116573925253754971",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1667,
+          "like_count": 57,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "我们刚认识的时候 那时候我们多好啊 说话毫无顾忌 发不完的消息 聊不完的话题 凌晨也不觉得困 我还常常和朋友炫耀你 听到你的名字都会开心好久 我深知我们已经回不去了 我们早就不是彼此记忆中的人了想到我们曾经也为对方流过泪 这就足够了 我也不会再执着了 你总是不理解我 或许你也有你的苦衷"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116885156044910794",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 981,
+          "following_count": 156,
+          "like_count": 785,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 986
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-28T17:27:45.000Z",
+        "description": "万达附近的做饭厨子了🧑‍🍳/平时抄点什么关于爱与生活的全是【臆想捏造】不实！",
+        "id": "1409564127916224512",
+        "is_identity_verified": false,
+        "location": "距离960m",
+        "most_recent_tweet_id": "2116753448440127632",
+        "name": "Aiduo",
+        "pinned_tweet_id": "2036826855203016802",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1409564127916224512/1731865452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1956171892169302017/ktOwPGje_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4824,
+          "following_count": 3705,
+          "like_count": 112307,
+          "listed_count": 7,
+          "media_count": 328,
+          "tweet_count": 5513
+        },
+        "url": "",
+        "username": "VgWgypKER24wJEX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

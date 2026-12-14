@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2129230266640269509",
+    "created_at": "2026-12-06T00:32:16.000Z",
+    "display_text_range": [
+      15,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T01:32:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129373322865713177"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2044097883503243264",
+          "start": 0,
+          "username": "Astraea270371"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129373322865713177",
+    "in_reply_to_user_id": "2044097883503243264",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129266529091158461",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Astraea270371 生活压力太大已经自顾不暇了 每天只是维持基础活动就已经很累👉👉.  我每天躺在床上什么都不想干 游戏也不玩也不聊天 就是躺着"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2129230266640269509",
+        "created_at": "2026-12-06T00:32:16.000Z",
+        "display_text_range": [
+          15,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T01:32:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129373322865713177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2044097883503243264",
+              "start": 0,
+              "username": "Astraea270371"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129373322865713177",
+        "in_reply_to_user_id": "2044097883503243264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129266529091158461",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Astraea270371 生活压力太大已经自顾不暇了 每天只是维持基础活动就已经很累👉👉.  我每天躺在床上什么都不想干 游戏也不玩也不聊天 就是躺着"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044097883503243264",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129230266640269509",
+        "created_at": "2026-12-05T17:27:55.000Z",
+        "display_text_range": [
+          12,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T18:27:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129266529091158461"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720585683184857088",
+              "start": 0,
+              "username": "xiaoqi3377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129266529091158461",
+        "in_reply_to_user_id": "1720585683184857088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129230266640269509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqi3377 很难啊，毕竟大多人或许一段时间关系好，但是一旦各奔东西了就很难维持了，虽然有些人能做到，但是对我也算不上容易的事，只能和较多的人维持比较一般的关系。这也是为什么养宠物猫或狗啥的会治愈人心了，只是可惜的是，以现在这个生活压力，已经完全没有那个精力去养宠物了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2129373322865713177",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1079,
+          "following_count": 155,
+          "like_count": 838,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 1162
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T16:58:31.000Z",
+        "description": "",
+        "id": "2044097883503243264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129266719520927882",
+        "name": "Astraea",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083768708095238144/3_h0NVED_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 3522,
+          "like_count": 10352,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 1325
+        },
+        "url": "",
+        "username": "Astraea270371",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

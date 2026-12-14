@@ -1,0 +1,201 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2124099995762835844",
+    "created_at": "2026-11-21T11:17:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:17:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124099995762835844"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2123765813106954240",
+          "start": 3,
+          "username": "Tttx6qn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124099995762835844",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123788427011469416",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Tttx6qn: 我想你你想我吗 我需要你你需要我吗 我依赖你你依赖我吗 我喜欢你你喜欢我吗 我把心事告诉你你也愿意把心事告诉我吗 我难过时想找你你难过时也会找我吗 我离不开你了你离得开我吗 我想一直和你在一起你想一直和我在一起吗 我想和你有以后你也想和你有以后吗 我爱…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2124099995762835844",
+        "created_at": "2026-11-21T11:17:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:17:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124099995762835844"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2123765813106954240",
+              "start": 3,
+              "username": "Tttx6qn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124099995762835844",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123788427011469416",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Tttx6qn: 我想你你想我吗 我需要你你需要我吗 我依赖你你依赖我吗 我喜欢你你喜欢我吗 我把心事告诉你你也愿意把心事告诉我吗 我难过时想找你你难过时也会找我吗 我离不开你了你离得开我吗 我想一直和你在一起你想一直和我在一起吗 我想和你有以后你也想和你有以后吗 我爱…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2123765813106954240",
+        "conversation_id": "2123788427011469416",
+        "created_at": "2026-11-20T14:39:53.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T15:39:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123788427011469416"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123788427011469416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1467,
+          "like_count": 44,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "我想你你想我吗 我需要你你需要我吗 我依赖你你依赖我吗 我喜欢你你喜欢我吗 我把心事告诉你你也愿意把心事告诉我吗 我难过时想找你你难过时也会找我吗 我离不开你了你离得开我吗 我想一直和你在一起你想一直和我在一起吗 我想和你有以后你也想和你有以后吗 我爱你你也爱我吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124099995762835844",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1073,
+          "following_count": 155,
+          "like_count": 819,
+          "listed_count": 1,
+          "media_count": 103,
+          "tweet_count": 1078
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-20T13:13:55.000Z",
+        "description": "或许原本就没有意义",
+        "id": "2123765813106954240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123788427011469416",
+        "name": "。",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123765813106954240/1795184944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123789887153508352/dfgDZzAg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 1,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "Tttx6qn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

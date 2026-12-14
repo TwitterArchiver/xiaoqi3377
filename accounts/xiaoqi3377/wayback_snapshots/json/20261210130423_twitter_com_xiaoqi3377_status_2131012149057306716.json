@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2131012149057306716",
+    "created_at": "2026-12-10T13:04:23.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:04:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131012149057306716"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1546749502618763264",
+          "start": 3,
+          "username": "yuua_ice_koi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131012149057306716",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 39
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130819095432143264",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuua_ice_koi: かれし〜！！！！\nこれして"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2131012149057306716",
+        "created_at": "2026-12-10T13:04:23.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:04:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131012149057306716"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1546749502618763264",
+              "start": 3,
+              "username": "yuua_ice_koi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131012149057306716",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 39
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130819095432143264",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuua_ice_koi: かれし〜！！！！\nこれして"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1546749502618763264",
+        "conversation_id": "2130819095432143264",
+        "created_at": "2026-12-10T00:17:15.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T01:17:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130819095432143264"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/minami71281/st…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/minami71281/status/2130657298347618555",
+              "start": 14,
+              "url": "https://t.co/6oGitWdyln"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130819095432143264",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 334,
+          "impression_count": 298423,
+          "like_count": 1831,
+          "quote_count": 8,
+          "reply_count": 0,
+          "retweet_count": 39
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130657298347618555",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "かれし〜！！！！\nこれして https://t.co/6oGitWdyln"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2131012149057306716",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1083,
+          "following_count": 154,
+          "like_count": 852,
+          "listed_count": 1,
+          "media_count": 119,
+          "tweet_count": 1205
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-12T06:53:25.000Z",
+        "description": "大阪⇔徳島 中距離恋愛🫶 彼氏→ @4216egroegbscl",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 17,
+                "username": "4216egroegbscl"
+              }
+            ]
+          }
+        },
+        "id": "1546749502618763264",
+        "is_identity_verified": false,
+        "location": "幸せは自分で掴み取る物💞",
+        "most_recent_tweet_id": "2131011411774149023",
+        "name": "結愛",
+        "pinned_tweet_id": "2100098429070545154",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1546749502618763264/1659413846",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076968338169966593/zEOhy2a3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 355,
+          "like_count": 11370,
+          "listed_count": 8,
+          "media_count": 71,
+          "tweet_count": 15495
+        },
+        "url": "",
+        "username": "yuua_ice_koi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

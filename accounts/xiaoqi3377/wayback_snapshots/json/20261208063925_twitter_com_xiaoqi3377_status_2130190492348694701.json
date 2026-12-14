@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130190481602793472"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2130190492348694701",
+    "created_at": "2026-12-08T06:39:25.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T07:39:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130190492348694701"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/uifmC7Qz7t",
+          "end": 47,
+          "expanded_url": "https://x.com/xiaoqi3377/status/2130190492348694701/photo/1",
+          "media_key": "3_2130190481602793472",
+          "start": 24,
+          "url": "https://t.co/uifmC7Qz7t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130190492348694701",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130190481602793472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "别闹了 我敢保证我跟0个人有无法忘怀的回忆🤓👉 https://t.co/uifmC7Qz7t"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 672,
+        "media_key": "3_2130190481602793472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY_09O_aUAAWCQh.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130190481602793472"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2130190492348694701",
+        "created_at": "2026-12-08T06:39:25.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:39:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130190492348694701"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uifmC7Qz7t",
+              "end": 47,
+              "expanded_url": "https://x.com/xiaoqi3377/status/2130190492348694701/photo/1",
+              "media_key": "3_2130190481602793472",
+              "start": 24,
+              "url": "https://t.co/uifmC7Qz7t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130190492348694701",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130190481602793472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "别闹了 我敢保证我跟0个人有无法忘怀的回忆🤓👉 https://t.co/uifmC7Qz7t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2130190492348694701",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1087,
+          "following_count": 154,
+          "like_count": 853,
+          "listed_count": 1,
+          "media_count": 122,
+          "tweet_count": 1204
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

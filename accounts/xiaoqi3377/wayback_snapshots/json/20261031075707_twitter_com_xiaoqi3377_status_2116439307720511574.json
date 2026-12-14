@@ -1,0 +1,183 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116439153084928000"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2116439307720511574",
+    "created_at": "2026-10-31T07:57:07.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T08:57:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116439307720511574"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/9pAscc2JZy",
+          "end": 33,
+          "expanded_url": "https://x.com/xiaoqi3377/status/2116439307720511574/video/1",
+          "media_key": "13_2116439153084928000",
+          "start": 10,
+          "url": "https://t.co/9pAscc2JZy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116439307720511574",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2116439153084928000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我不是你的小狗吗！ https://t.co/9pAscc2JZy"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11570,
+        "height": 952,
+        "media_key": "13_2116439153084928000",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116439153084928000/img/0VfzXrkfA-XU54MD.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116439153084928000/vid/avc1/320x474/fzb-Xo1gcaNsAHQ0.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116439153084928000/vid/avc1/480x710/KlTR_uj5hrWsLLoZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116439153084928000/vid/avc1/642x952/HKFovN_PyqiUidiC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116439153084928000/pl/ChJQ2RsmkWAg4d-B.m3u8"
+          }
+        ],
+        "width": 642
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116439153084928000"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2116439307720511574",
+        "created_at": "2026-10-31T07:57:07.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T08:57:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116439307720511574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9pAscc2JZy",
+              "end": 33,
+              "expanded_url": "https://x.com/xiaoqi3377/status/2116439307720511574/video/1",
+              "media_key": "13_2116439153084928000",
+              "start": 10,
+              "url": "https://t.co/9pAscc2JZy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116439307720511574",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2116439153084928000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我不是你的小狗吗！ https://t.co/9pAscc2JZy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116439307720511574",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 777,
+          "following_count": 156,
+          "like_count": 778,
+          "listed_count": 1,
+          "media_count": 110,
+          "tweet_count": 966
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

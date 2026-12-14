@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116445315574505472"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2116445330397122646",
+    "created_at": "2026-10-31T08:21:03.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T09:21:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116445330397122646"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/PtHRWFH6v6",
+          "end": 51,
+          "expanded_url": "https://x.com/xiaoqi3377/status/2116445330397122646/photo/1",
+          "media_key": "3_2116445315574505472",
+          "start": 28,
+          "url": "https://t.co/PtHRWFH6v6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116445330397122646",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116445315574505472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我火了那我圈一下\n不给钱就捣蛋\n给我米我会给你0个好处 https://t.co/PtHRWFH6v6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2116445315574505472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8fzRVboAA--z-.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116445315574505472"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2116445330397122646",
+        "created_at": "2026-10-31T08:21:03.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T09:21:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116445330397122646"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PtHRWFH6v6",
+              "end": 51,
+              "expanded_url": "https://x.com/xiaoqi3377/status/2116445330397122646/photo/1",
+              "media_key": "3_2116445315574505472",
+              "start": 28,
+              "url": "https://t.co/PtHRWFH6v6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116445330397122646",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116445315574505472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我火了那我圈一下\n不给钱就捣蛋\n给我米我会给你0个好处 https://t.co/PtHRWFH6v6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116445330397122646",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 156,
+          "like_count": 778,
+          "listed_count": 1,
+          "media_count": 110,
+          "tweet_count": 966
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

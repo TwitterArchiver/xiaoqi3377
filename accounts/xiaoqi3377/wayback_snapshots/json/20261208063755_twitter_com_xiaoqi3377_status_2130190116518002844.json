@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130190099363270656"
+      ]
+    },
+    "author_id": "1720585683184857088",
+    "conversation_id": "2130190116518002844",
+    "created_at": "2026-12-08T06:37:55.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T07:37:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130190116518002844"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/UeWHX4qMIU",
+          "end": 90,
+          "expanded_url": "https://x.com/xiaoqi3377/status/2130190116518002844/photo/1",
+          "media_key": "3_2130190099363270656",
+          "start": 67,
+          "url": "https://t.co/UeWHX4qMIU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130190116518002844",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130190099363270656"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "谢谢你 我有对象 如果只是做朋友可以 但是麻烦你确保自己是个有意思有礼貌的人 我没有义务提供任何情绪价值  也不会发展多余的亲密关系 https://t.co/UeWHX4qMIU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 859,
+        "media_key": "3_2130190099363270656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY_0m_CaEAAttqn.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130190099363270656"
+          ]
+        },
+        "author_id": "1720585683184857088",
+        "conversation_id": "2130190116518002844",
+        "created_at": "2026-12-08T06:37:55.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T07:37:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130190116518002844"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UeWHX4qMIU",
+              "end": 90,
+              "expanded_url": "https://x.com/xiaoqi3377/status/2130190116518002844/photo/1",
+              "media_key": "3_2130190099363270656",
+              "start": 67,
+              "url": "https://t.co/UeWHX4qMIU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130190116518002844",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130190099363270656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谢谢你 我有对象 如果只是做朋友可以 但是麻烦你确保自己是个有意思有礼貌的人 我没有义务提供任何情绪价值  也不会发展多余的亲密关系 https://t.co/UeWHX4qMIU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "那就给我吧 你口中的美好的独一无二的爱",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "location": "两颗心的距离是多远",
+        "most_recent_tweet_id": "2130190116518002844",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2123231827276234845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128103833696178176/RAPr1i3D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1087,
+          "following_count": 154,
+          "like_count": 853,
+          "listed_count": 1,
+          "media_count": 120,
+          "tweet_count": 1202
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

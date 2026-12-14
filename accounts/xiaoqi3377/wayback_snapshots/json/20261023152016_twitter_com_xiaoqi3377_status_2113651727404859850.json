@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1720585683184857088",
+    "conversation_id": "2113651727404859850",
+    "created_at": "2026-10-23T15:20:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T16:20:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113651727404859850"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1878142610805788672",
+          "start": 3,
+          "username": "yukinoo_123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113651727404859850",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113317428528906610",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yukinoo_123: 我其实总是陷入一种很悲伤的情绪 我理智认为不应该用时间长短来衡量一段关系的好坏 也从每段关系里获得了一点点能让自己更成熟更自洽的能力 这些都能证明过去的感情并不全是坏事 \n可我感性上又很难过 你们总安慰我说我很好 我会遇见同样对我好的人 可我总…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720585683184857088",
+        "conversation_id": "2113651727404859850",
+        "created_at": "2026-10-23T15:20:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T16:20:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113651727404859850"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1878142610805788672",
+              "start": 3,
+              "username": "yukinoo_123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113651727404859850",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113317428528906610",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yukinoo_123: 我其实总是陷入一种很悲伤的情绪 我理智认为不应该用时间长短来衡量一段关系的好坏 也从每段关系里获得了一点点能让自己更成熟更自洽的能力 这些都能证明过去的感情并不全是坏事 \n可我感性上又很难过 你们总安慰我说我很好 我会遇见同样对我好的人 可我总…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878142610805788672",
+        "conversation_id": "2113317428528906610",
+        "created_at": "2026-10-22T17:11:53.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T18:11:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113317428528906610"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113317428528906610",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4026,
+          "like_count": 148,
+          "quote_count": 0,
+          "reply_count": 35,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "我其实总是陷入一种很悲伤的情绪 我理智认为不应该用时间长短来衡量一段关系的好坏 也从每段关系里获得了一点点能让自己更成熟更自洽的能力 这些都能证明过去的感情并不全是坏事 \n可我感性上又很难过 你们总安慰我说我很好 我会遇见同样对我好的人 可我总是谈不好恋爱 每段感情也总是很短命"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-03T23:36:21.000Z",
+        "description": "两颗心的距离是多远？",
+        "id": "1720585683184857088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113651727404859850",
+        "name": "第七滴眼淚",
+        "pinned_tweet_id": "2087610859300479283",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720585683184857088/1783959391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106384641272033280/-6bikslT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 395,
+          "following_count": 162,
+          "like_count": 813,
+          "listed_count": 0,
+          "media_count": 160,
+          "tweet_count": 1003
+        },
+        "url": "",
+        "username": "xiaoqi3377",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-11T18:11:28.000Z",
+        "description": "纯绿 不看生殖器 不礼貌私信会公开骂\n不熟的异性不要用太亲密的称呼 看着难受\n把我内容发墙内的全家替我挡灾😇\n匿名提问🔗 https://t.co/pTsNSyYIuO",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/7hooi",
+                "end": 84,
+                "expanded_url": "https://ngl.link/7hooi",
+                "start": 61,
+                "url": "https://t.co/pTsNSyYIuO"
+              }
+            ]
+          }
+        },
+        "id": "1878142610805788672",
+        "is_identity_verified": false,
+        "location": "不与傻瓜论短长。问我约不约的你全家死完了",
+        "most_recent_tweet_id": "2113577015777386897",
+        "name": "分手后用烟头把前任烫成斑点狗",
+        "pinned_tweet_id": "2104194730712297866",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878142610805788672/1790527643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104151397868429312/CRp4zUTS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5213,
+          "following_count": 390,
+          "like_count": 4345,
+          "listed_count": 10,
+          "media_count": 304,
+          "tweet_count": 4751
+        },
+        "url": "",
+        "username": "yukinoo_123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
